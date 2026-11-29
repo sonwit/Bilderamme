@@ -5,16 +5,16 @@
  "terskel": 0.5,
  "arter": {
   "Pica pica": {
-   "dager": 64,
+   "dager": 65,
    "beste": 1.0,
    "foerst": "2026-07-27",
-   "sist": "2026-11-28"
+   "sist": "2026-11-29"
   },
   "Chloris chloris": {
-   "dager": 38,
+   "dager": 39,
    "beste": 0.99,
    "foerst": "2026-07-27",
-   "sist": "2026-11-28"
+   "sist": "2026-11-29"
   },
   "Parus major": {
    "dager": 34,
@@ -35,10 +35,10 @@
    "sist": "2026-11-29"
   },
   "Pyrrhula pyrrhula": {
-   "dager": 21,
+   "dager": 22,
    "beste": 0.99,
    "foerst": "2026-09-08",
-   "sist": "2026-11-28"
+   "sist": "2026-11-29"
   },
   "Acanthis flammea": {
    "dager": 20,
@@ -47,10 +47,10 @@
    "sist": "2026-11-29"
   },
   "Spinus spinus": {
-   "dager": 18,
+   "dager": 19,
    "beste": 0.98,
    "foerst": "2026-08-25",
-   "sist": "2026-11-27"
+   "sist": "2026-11-29"
   },
   "Cyanistes caeruleus": {
    "dager": 16,
