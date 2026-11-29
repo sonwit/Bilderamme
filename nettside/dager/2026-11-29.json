@@ -1,0 +1,63 @@
+{
+ "dato": "2026-11-29",
+ "tegnet": "09:37",
+ "periode": "06:41–09:44",
+ "opptak": 11,
+ "vaer": "Overskyet · -2° · 3 m/s",
+ "antall_arter": 3,
+ "hoert": [
+  {
+   "nr": 1,
+   "norsk": "Pilfink",
+   "latin": "Passer montanus",
+   "sikkerhet": 63,
+   "tid": "08:44",
+   "belegg": "7 ggr",
+   "boks": [
+    636,
+    1217,
+    805,
+    1370
+   ],
+   "merke": [
+    664,
+    1382
+   ]
+  },
+  {
+   "nr": 2,
+   "norsk": "Gråsisik",
+   "latin": "Acanthis flammea",
+   "sikkerhet": 43,
+   "tid": "08:44–08:59",
+   "belegg": "2 økter",
+   "boks": [
+    303,
+    1262,
+    449,
+    1408
+   ],
+   "merke": [
+    314,
+    1410
+   ]
+  }
+ ],
+ "ogsaa": [
+  "Kaie"
+ ],
+ "bilde": "2026-11-29.png",
+ "doegn": [
+  {"t": "06:41", "arter": []},
+  {"t": "06:59", "arter": []},
+  {"t": "07:29", "arter": []},
+  {"t": "07:59", "arter": []},
+  {"t": "08:14", "arter": []},
+  {"t": "08:29", "arter": []},
+  {"t": "08:44", "arter": [["Pilfink", "Passer montanus", 63]]},
+  {"t": "08:59", "arter": []},
+  {"t": "09:14", "arter": []},
+  {"t": "09:29", "arter": []},
+  {"t": "09:44", "arter": []}
+ ]
+}
