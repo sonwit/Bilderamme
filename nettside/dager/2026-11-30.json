@@ -1,23 +1,41 @@
 {
  "dato": "2026-11-30",
- "tegnet": "09:38",
- "periode": "06:39–09:44",
- "opptak": 11,
- "vaer": "Tåke · 0° · 1 m/s",
- "antall_arter": 5,
+ "tegnet": "16:00",
+ "periode": "06:39–15:59",
+ "opptak": 28,
+ "vaer": "Tåke · 2° · 4 m/s",
+ "antall_arter": 11,
  "hoert": [
   {
    "nr": 1,
-   "norsk": "Grønnfink",
-   "latin": "Chloris chloris",
-   "sikkerhet": 88,
-   "tid": "09:14",
-   "belegg": "1 ggr",
+   "norsk": "Blåmeis",
+   "latin": "Cyanistes caeruleus",
+   "sikkerhet": 91,
+   "tid": "10:29",
+   "belegg": "5 ggr",
    "boks": [
-    582,
-    1232,
-    776,
-    1377
+    994,
+    579,
+    1124,
+    686
+   ],
+   "merke": [
+    999,
+    698
+   ]
+  },
+  {
+   "nr": 2,
+   "norsk": "Dompap",
+   "latin": "Pyrrhula pyrrhula",
+   "sikkerhet": 89,
+   "tid": "11:14",
+   "belegg": "7 ggr",
+   "boks": [
+    592,
+    1211,
+    757,
+    1395
    ],
    "merke": [
     664,
@@ -25,7 +43,43 @@
    ]
   },
   {
-   "nr": 2,
+   "nr": 3,
+   "norsk": "Grønnfink",
+   "latin": "Chloris chloris",
+   "sikkerhet": 88,
+   "tid": "09:14–11:29",
+   "belegg": "2 økter",
+   "boks": [
+    238,
+    1266,
+    422,
+    1404
+   ],
+   "merke": [
+    314,
+    1410
+   ]
+  },
+  {
+   "nr": 4,
+   "norsk": "Kjøttmeis",
+   "latin": "Parus major",
+   "sikkerhet": 56,
+   "tid": "10:59",
+   "belegg": "1 ggr",
+   "boks": [
+    796,
+    923,
+    956,
+    1048
+   ],
+   "merke": [
+    864,
+    1052
+   ]
+  },
+  {
+   "nr": 5,
    "norsk": "Grønnstilk",
    "latin": "Tringa glareola",
    "sikkerhet": 50,
@@ -44,6 +98,9 @@
   }
  ],
  "ogsaa": [
+  "Gråsisik",
+  "Gråspurv",
+  "Gray Wagtail",
   "Flaggspett",
   "Låvesvale",
   "Jernspurv"
@@ -60,6 +117,23 @@
   {"t": "08:59", "arter": []},
   {"t": "09:14", "arter": [["Grønnfink", "Chloris chloris", 88]]},
   {"t": "09:29", "arter": [["Grønnstilk", "Tringa glareola", 50]]},
-  {"t": "09:44", "arter": []}
+  {"t": "09:44", "arter": []},
+  {"t": "09:59", "arter": []},
+  {"t": "10:14", "arter": []},
+  {"t": "10:29", "arter": [["Blåmeis", "Cyanistes caeruleus", 91]]},
+  {"t": "10:44", "arter": []},
+  {"t": "10:59", "arter": [["Kjøttmeis", "Parus major", 56]]},
+  {"t": "11:14", "arter": [["Dompap", "Pyrrhula pyrrhula", 89]]},
+  {"t": "11:29", "arter": [["Grønnfink", "Chloris chloris", 66]]},
+  {"t": "11:44", "arter": []},
+  {"t": "11:59", "arter": []},
+  {"t": "12:29", "arter": []},
+  {"t": "12:59", "arter": []},
+  {"t": "13:29", "arter": []},
+  {"t": "13:59", "arter": []},
+  {"t": "14:29", "arter": []},
+  {"t": "14:59", "arter": []},
+  {"t": "15:29", "arter": []},
+  {"t": "15:59", "arter": []}
  ]
 }
