@@ -1,0 +1,65 @@
+{
+ "dato": "2026-11-30",
+ "tegnet": "09:38",
+ "periode": "06:39–09:44",
+ "opptak": 11,
+ "vaer": "Tåke · 0° · 1 m/s",
+ "antall_arter": 5,
+ "hoert": [
+  {
+   "nr": 1,
+   "norsk": "Grønnfink",
+   "latin": "Chloris chloris",
+   "sikkerhet": 88,
+   "tid": "09:14",
+   "belegg": "1 ggr",
+   "boks": [
+    582,
+    1232,
+    776,
+    1377
+   ],
+   "merke": [
+    664,
+    1382
+   ]
+  },
+  {
+   "nr": 2,
+   "norsk": "Grønnstilk",
+   "latin": "Tringa glareola",
+   "sikkerhet": 50,
+   "tid": "09:29",
+   "belegg": "1 ggr",
+   "boks": [
+    660,
+    597,
+    780,
+    692
+   ],
+   "merke": [
+    624,
+    692
+   ]
+  }
+ ],
+ "ogsaa": [
+  "Flaggspett",
+  "Låvesvale",
+  "Jernspurv"
+ ],
+ "bilde": "2026-11-30.png",
+ "doegn": [
+  {"t": "06:39", "arter": []},
+  {"t": "06:59", "arter": []},
+  {"t": "07:28", "arter": []},
+  {"t": "07:59", "arter": []},
+  {"t": "08:14", "arter": []},
+  {"t": "08:29", "arter": []},
+  {"t": "08:43", "arter": []},
+  {"t": "08:59", "arter": []},
+  {"t": "09:14", "arter": [["Grønnfink", "Chloris chloris", 88]]},
+  {"t": "09:29", "arter": [["Grønnstilk", "Tringa glareola", 50]]},
+  {"t": "09:44", "arter": []}
+ ]
+}

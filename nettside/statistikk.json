@@ -11,10 +11,10 @@
    "sist": "2026-11-29"
   },
   "Chloris chloris": {
-   "dager": 39,
+   "dager": 40,
    "beste": 0.99,
    "foerst": "2026-07-27",
-   "sist": "2026-11-29"
+   "sist": "2026-11-30"
   },
   "Parus major": {
    "dager": 34,
@@ -333,6 +333,12 @@
    "beste": 0.5,
    "foerst": "2026-11-18",
    "sist": "2026-11-18"
+  },
+  "Tringa glareola": {
+   "dager": 1,
+   "beste": 0.5,
+   "foerst": "2026-11-30",
+   "sist": "2026-11-30"
   },
   "Fringilla montifringilla": {
    "dager": 1,
