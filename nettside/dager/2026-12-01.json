@@ -1,0 +1,54 @@
+{
+ "dato": "2026-12-01",
+ "tegnet": "16:00",
+ "periode": "06:44–15:59",
+ "opptak": 19,
+ "vaer": "Tåke · 7° · 5 m/s",
+ "antall_arter": 3,
+ "hoert": [
+  {
+   "nr": 1,
+   "norsk": "Grønnfink",
+   "latin": "Chloris chloris",
+   "sikkerhet": 77,
+   "tid": "11:29",
+   "belegg": "1 ggr",
+   "boks": [
+    582,
+    1232,
+    776,
+    1377
+   ],
+   "merke": [
+    664,
+    1382
+   ]
+  }
+ ],
+ "ogsaa": [
+  "Gråspurv",
+  "Gråsisik"
+ ],
+ "bilde": "2026-12-01.png",
+ "doegn": [
+  {"t": "06:44", "arter": []},
+  {"t": "06:59", "arter": []},
+  {"t": "07:58", "arter": []},
+  {"t": "08:14", "arter": []},
+  {"t": "08:29", "arter": []},
+  {"t": "08:59", "arter": []},
+  {"t": "09:14", "arter": []},
+  {"t": "09:29", "arter": []},
+  {"t": "09:59", "arter": []},
+  {"t": "10:29", "arter": []},
+  {"t": "10:59", "arter": []},
+  {"t": "11:29", "arter": [["Grønnfink", "Chloris chloris", 77]]},
+  {"t": "11:59", "arter": []},
+  {"t": "12:29", "arter": []},
+  {"t": "12:59", "arter": []},
+  {"t": "13:58", "arter": []},
+  {"t": "14:58", "arter": []},
+  {"t": "15:29", "arter": []},
+  {"t": "15:59", "arter": []}
+ ]
+}
