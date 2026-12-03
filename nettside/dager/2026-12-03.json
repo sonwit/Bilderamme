@@ -1,10 +1,10 @@
 {
  "dato": "2026-12-03",
- "tegnet": "09:37",
- "periode": "06:38–09:29",
- "opptak": 6,
- "vaer": "Delvis skyet · 2° · 4 m/s",
- "antall_arter": 2,
+ "tegnet": "16:00",
+ "periode": "06:38–15:58",
+ "opptak": 16,
+ "vaer": "Overskyet · 4° · 3 m/s",
+ "antall_arter": 7,
  "hoert": [
   {
    "nr": 1,
@@ -23,10 +23,32 @@
     675,
     1386
    ]
+  },
+  {
+   "nr": 2,
+   "norsk": "Kjøttmeis",
+   "latin": "Parus major",
+   "sikkerhet": 58,
+   "tid": "09:59–12:29",
+   "belegg": "2 økter",
+   "boks": [
+    290,
+    1248,
+    462,
+    1383
+   ],
+   "merke": [
+    314,
+    1386
+   ]
   }
  ],
  "ogsaa": [
-  "Nøtteskrike"
+  "Kjernebiter",
+  "Grønnfink",
+  "Nøtteskrike",
+  "Blåmeis",
+  "Svartmeis"
  ],
  "bilde": "2026-12-03.png",
  "doegn": [
@@ -35,6 +57,16 @@
   {"t": "07:58", "arter": []},
   {"t": "08:29", "arter": []},
   {"t": "08:59", "arter": [["Skjære", "Pica pica", 96]]},
-  {"t": "09:29", "arter": []}
+  {"t": "09:29", "arter": []},
+  {"t": "09:59", "arter": []},
+  {"t": "10:29", "arter": []},
+  {"t": "10:59", "arter": []},
+  {"t": "11:29", "arter": []},
+  {"t": "11:59", "arter": []},
+  {"t": "12:29", "arter": [["Kjøttmeis", "Parus major", 58]]},
+  {"t": "12:59", "arter": []},
+  {"t": "13:58", "arter": []},
+  {"t": "14:58", "arter": []},
+  {"t": "15:58", "arter": []}
  ]
 }
