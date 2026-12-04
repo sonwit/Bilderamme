@@ -5,10 +5,10 @@
  "terskel": 0.5,
  "arter": {
   "Pica pica": {
-   "dager": 66,
+   "dager": 67,
    "beste": 1.0,
    "foerst": "2026-07-27",
-   "sist": "2026-12-03"
+   "sist": "2026-12-04"
   },
   "Chloris chloris": {
    "dager": 42,
@@ -17,10 +17,10 @@
    "sist": "2026-12-02"
   },
   "Parus major": {
-   "dager": 36,
+   "dager": 37,
    "beste": 0.99,
    "foerst": "2026-08-03",
-   "sist": "2026-12-03"
+   "sist": "2026-12-04"
   },
   "Dryobates minor": {
    "dager": 30,
@@ -29,10 +29,10 @@
    "sist": "2026-11-28"
   },
   "Passer montanus": {
-   "dager": 24,
+   "dager": 25,
    "beste": 0.94,
    "foerst": "2026-09-25",
-   "sist": "2026-11-29"
+   "sist": "2026-12-04"
   },
   "Pyrrhula pyrrhula": {
    "dager": 23,
@@ -106,17 +106,17 @@
    "foerst": "2026-09-24",
    "sist": "2026-11-21"
   },
+  "Turdus iliacus": {
+   "dager": 6,
+   "beste": 0.89,
+   "foerst": "2026-07-28",
+   "sist": "2026-12-04"
+  },
   "Periparus ater": {
    "dager": 6,
    "beste": 0.77,
    "foerst": "2026-09-02",
    "sist": "2026-11-09"
-  },
-  "Turdus iliacus": {
-   "dager": 5,
-   "beste": 0.85,
-   "foerst": "2026-07-28",
-   "sist": "2026-10-03"
   },
   "Anas platyrhynchos": {
    "dager": 5,
@@ -130,6 +130,12 @@
    "foerst": "2026-08-21",
    "sist": "2026-11-27"
   },
+  "Corvus corone": {
+   "dager": 5,
+   "beste": 0.71,
+   "foerst": "2026-11-08",
+   "sist": "2026-12-04"
+  },
   "Strix aluco": {
    "dager": 4,
    "beste": 0.81,
@@ -142,11 +148,11 @@
    "foerst": "2026-11-07",
    "sist": "2026-11-26"
   },
-  "Corvus corone": {
-   "dager": 4,
-   "beste": 0.71,
-   "foerst": "2026-11-08",
-   "sist": "2026-11-28"
+  "Regulus regulus": {
+   "dager": 3,
+   "beste": 0.96,
+   "foerst": "2026-09-09",
+   "sist": "2026-12-04"
   },
   "Loxia leucoptera": {
    "dager": 3,
@@ -171,12 +177,6 @@
    "beste": 0.59,
    "foerst": "2026-08-04",
    "sist": "2026-09-03"
-  },
-  "Regulus regulus": {
-   "dager": 2,
-   "beste": 0.96,
-   "foerst": "2026-09-09",
-   "sist": "2026-11-27"
   },
   "Lophophanes cristatus": {
    "dager": 2,

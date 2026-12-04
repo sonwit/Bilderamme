@@ -1,32 +1,142 @@
 {
  "dato": "2026-12-04",
- "tegnet": "09:37",
- "periode": "06:39–09:29",
- "opptak": 6,
- "vaer": "Klarvær · 1° · 2 m/s",
- "antall_arter": 2,
+ "tegnet": "16:00",
+ "periode": "06:39–15:58",
+ "opptak": 15,
+ "vaer": "Lettskyet · 1° · 1 m/s",
+ "antall_arter": 10,
  "hoert": [
   {
    "nr": 1,
+   "norsk": "Skjære",
+   "latin": "Pica pica",
+   "sikkerhet": 94,
+   "tid": "11:29–11:59",
+   "belegg": "2 økter",
+   "boks": [
+    592,
+    1144,
+    964,
+    1418
+   ],
+   "merke": [
+    675,
+    1386
+   ]
+  },
+  {
+   "nr": 2,
    "norsk": "Grønnsisik",
    "latin": "Spinus spinus",
    "sikkerhet": 90,
    "tid": "08:29",
    "belegg": "2 ggr",
    "boks": [
-    648,
-    1231,
-    797,
-    1374
+    930,
+    459,
+    1054,
+    578
    ],
    "merke": [
-    664,
-    1382
+    974,
+    587
+   ]
+  },
+  {
+   "nr": 3,
+   "norsk": "Rødvingetrost",
+   "latin": "Turdus iliacus",
+   "sikkerhet": 89,
+   "tid": "10:29",
+   "belegg": "1 ggr",
+   "boks": [
+    234,
+    1215,
+    441,
+    1398
+   ],
+   "merke": [
+    314,
+    1386
+   ]
+  },
+  {
+   "nr": 4,
+   "norsk": "Pilfink",
+   "latin": "Passer montanus",
+   "sikkerhet": 79,
+   "tid": "10:59–13:58",
+   "belegg": "2 økter",
+   "boks": [
+    808,
+    905,
+    956,
+    1039
+   ],
+   "merke": [
+    864,
+    1052
+   ]
+  },
+  {
+   "nr": 5,
+   "norsk": "Kjøttmeis",
+   "latin": "Parus major",
+   "sikkerhet": 60,
+   "tid": "09:59",
+   "belegg": "1 ggr",
+   "boks": [
+    940,
+    579,
+    1086,
+    693
+   ],
+   "merke": [
+    999,
+    698
+   ]
+  },
+  {
+   "nr": 6,
+   "norsk": "Fuglekonge",
+   "latin": "Regulus regulus",
+   "sikkerhet": 55,
+   "tid": "11:59",
+   "belegg": "1 ggr",
+   "boks": [
+    963,
+    85,
+    1067,
+    168
+   ],
+   "merke": [
+    964,
+    167
+   ]
+  },
+  {
+   "nr": 7,
+   "norsk": "Svartkråke",
+   "latin": "Corvus corone",
+   "sikkerhet": 53,
+   "tid": "11:59–12:58",
+   "belegg": "2 økter",
+   "boks": [
+    632,
+    557,
+    809,
+    731
+   ],
+   "merke": [
+    596,
+    731
    ]
   }
  ],
  "ogsaa": [
-  "Gråspurv"
+  "Gråspurv",
+  "Bokfink",
+  "Dompap"
  ],
  "bilde": "2026-12-04.png",
  "doegn": [
@@ -35,6 +145,15 @@
   {"t": "07:58", "arter": []},
   {"t": "08:29", "arter": [["Grønnsisik", "Spinus spinus", 90]]},
   {"t": "08:59", "arter": []},
-  {"t": "09:29", "arter": []}
+  {"t": "09:29", "arter": []},
+  {"t": "09:59", "arter": [["Kjøttmeis", "Parus major", 60]]},
+  {"t": "10:29", "arter": [["Rødvingetrost", "Turdus iliacus", 89]]},
+  {"t": "10:59", "arter": [["Pilfink", "Passer montanus", 79]]},
+  {"t": "11:29", "arter": [["Skjære", "Pica pica", 74]]},
+  {"t": "11:59", "arter": [["Skjære", "Pica pica", 94], ["Fuglekonge", "Regulus regulus", 55]]},
+  {"t": "12:58", "arter": [["Svartkråke", "Corvus corone", 53]]},
+  {"t": "13:58", "arter": []},
+  {"t": "14:58", "arter": []},
+  {"t": "15:58", "arter": []}
  ]
 }
