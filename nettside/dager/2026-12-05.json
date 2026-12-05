@@ -1,0 +1,57 @@
+{
+ "dato": "2026-12-05",
+ "tegnet": "09:37",
+ "periode": "06:31–09:29",
+ "opptak": 5,
+ "vaer": "Tåke · -1° · 2 m/s",
+ "antall_arter": 3,
+ "hoert": [
+  {
+   "nr": 1,
+   "norsk": "Gråspurv",
+   "latin": "Passer domesticus",
+   "sikkerhet": 67,
+   "tid": "08:58",
+   "belegg": "1 ggr",
+   "boks": [
+    619,
+    1241,
+    815,
+    1384
+   ],
+   "merke": [
+    664,
+    1382
+   ]
+  },
+  {
+   "nr": 2,
+   "norsk": "Pilfink",
+   "latin": "Passer montanus",
+   "sikkerhet": 54,
+   "tid": "08:58",
+   "belegg": "2 ggr",
+   "boks": [
+    289,
+    1227,
+    450,
+    1373
+   ],
+   "merke": [
+    314,
+    1386
+   ]
+  }
+ ],
+ "ogsaa": [
+  "Stær"
+ ],
+ "bilde": "2026-12-05.png",
+ "doegn": [
+  {"t": "06:31", "arter": []},
+  {"t": "06:59", "arter": []},
+  {"t": "07:58", "arter": []},
+  {"t": "08:58", "arter": [["Gråspurv", "Passer domesticus", 67], ["Pilfink", "Passer montanus", 54]]},
+  {"t": "09:29", "arter": []}
+ ]
+}
