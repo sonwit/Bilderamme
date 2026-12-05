@@ -1,50 +1,108 @@
 {
  "dato": "2026-12-05",
- "tegnet": "09:37",
- "periode": "06:31–09:29",
- "opptak": 5,
- "vaer": "Tåke · -1° · 2 m/s",
- "antall_arter": 3,
+ "tegnet": "16:00",
+ "periode": "06:31–15:58",
+ "opptak": 14,
+ "vaer": "Delvis skyet · -1° · 4 m/s",
+ "antall_arter": 10,
  "hoert": [
   {
    "nr": 1,
+   "norsk": "Gråsisik",
+   "latin": "Acanthis flammea",
+   "sikkerhet": 98,
+   "tid": "10:29",
+   "belegg": "6 ggr",
+   "boks": [
+    951,
+    570,
+    1075,
+    694
+   ],
+   "merke": [
+    999,
+    698
+   ]
+  },
+  {
+   "nr": 2,
+   "norsk": "Slagugle",
+   "latin": "Strix uralensis",
+   "sikkerhet": 80,
+   "tid": "09:59",
+   "belegg": "1 ggr",
+   "boks": [
+    592,
+    1071,
+    885,
+    1438
+   ],
+   "merke": [
+    736,
+    1384
+   ]
+  },
+  {
+   "nr": 3,
    "norsk": "Gråspurv",
    "latin": "Passer domesticus",
    "sikkerhet": 67,
    "tid": "08:58",
    "belegg": "1 ggr",
    "boks": [
-    619,
-    1241,
-    815,
-    1384
+    273,
+    1251,
+    459,
+    1387
    ],
    "merke": [
-    664,
-    1382
+    314,
+    1386
    ]
   },
   {
-   "nr": 2,
+   "nr": 4,
+   "norsk": "Fuglekonge",
+   "latin": "Regulus regulus",
+   "sikkerhet": 62,
+   "tid": "12:58",
+   "belegg": "1 ggr",
+   "boks": [
+    937,
+    499,
+    1051,
+    590
+   ],
+   "merke": [
+    974,
+    587
+   ]
+  },
+  {
+   "nr": 5,
    "norsk": "Pilfink",
    "latin": "Passer montanus",
    "sikkerhet": 54,
    "tid": "08:58",
    "belegg": "2 ggr",
    "boks": [
-    289,
-    1227,
-    450,
-    1373
+    808,
+    905,
+    956,
+    1039
    ],
    "merke": [
-    314,
-    1386
+    864,
+    1052
    ]
   }
  ],
  "ogsaa": [
-  "Stær"
+  "Grønnfink",
+  "Stær",
+  "Blåmeis",
+  "Gray Wagtail",
+  "Kjernebiter"
  ],
  "bilde": "2026-12-05.png",
  "doegn": [
@@ -52,6 +110,15 @@
   {"t": "06:59", "arter": []},
   {"t": "07:58", "arter": []},
   {"t": "08:58", "arter": [["Gråspurv", "Passer domesticus", 67], ["Pilfink", "Passer montanus", 54]]},
-  {"t": "09:29", "arter": []}
+  {"t": "09:29", "arter": []},
+  {"t": "09:59", "arter": [["Slagugle", "Strix uralensis", 80]]},
+  {"t": "10:29", "arter": [["Gråsisik", "Acanthis flammea", 98]]},
+  {"t": "10:59", "arter": []},
+  {"t": "11:29", "arter": []},
+  {"t": "11:59", "arter": []},
+  {"t": "12:58", "arter": [["Fuglekonge", "Regulus regulus", 62]]},
+  {"t": "13:58", "arter": []},
+  {"t": "14:58", "arter": []},
+  {"t": "15:58", "arter": []}
  ]
 }

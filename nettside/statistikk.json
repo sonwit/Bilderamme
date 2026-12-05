@@ -41,10 +41,10 @@
    "sist": "2026-11-30"
   },
   "Acanthis flammea": {
-   "dager": 21,
+   "dager": 22,
    "beste": 0.98,
    "foerst": "2026-08-27",
-   "sist": "2026-11-30"
+   "sist": "2026-12-05"
   },
   "Spinus spinus": {
    "dager": 20,
@@ -118,6 +118,12 @@
    "foerst": "2026-09-02",
    "sist": "2026-11-09"
   },
+  "Strix uralensis": {
+   "dager": 5,
+   "beste": 0.81,
+   "foerst": "2026-11-07",
+   "sist": "2026-12-05"
+  },
   "Anas platyrhynchos": {
    "dager": 5,
    "beste": 0.8,
@@ -136,23 +142,17 @@
    "foerst": "2026-11-08",
    "sist": "2026-12-04"
   },
+  "Regulus regulus": {
+   "dager": 4,
+   "beste": 0.96,
+   "foerst": "2026-09-09",
+   "sist": "2026-12-05"
+  },
   "Strix aluco": {
    "dager": 4,
    "beste": 0.81,
    "foerst": "2026-08-19",
    "sist": "2026-09-24"
-  },
-  "Strix uralensis": {
-   "dager": 4,
-   "beste": 0.79,
-   "foerst": "2026-11-07",
-   "sist": "2026-11-26"
-  },
-  "Regulus regulus": {
-   "dager": 3,
-   "beste": 0.96,
-   "foerst": "2026-09-09",
-   "sist": "2026-12-04"
   },
   "Loxia leucoptera": {
    "dager": 3,
