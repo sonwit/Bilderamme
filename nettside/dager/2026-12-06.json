@@ -1,13 +1,31 @@
 {
  "dato": "2026-12-06",
- "tegnet": "09:37",
- "periode": "06:40–09:28",
- "opptak": 4,
- "vaer": "Klarvær · -1° · 1 m/s",
- "antall_arter": 9,
+ "tegnet": "16:00",
+ "periode": "06:40–15:58",
+ "opptak": 14,
+ "vaer": "Klarvær · 0° · 2 m/s",
+ "antall_arter": 13,
  "hoert": [
   {
    "nr": 1,
+   "norsk": "Skjære",
+   "latin": "Pica pica",
+   "sikkerhet": 94,
+   "tid": "08:58–13:58",
+   "belegg": "8 økter",
+   "boks": [
+    592,
+    1144,
+    964,
+    1418
+   ],
+   "merke": [
+    675,
+    1386
+   ]
+  },
+  {
+   "nr": 2,
    "norsk": "Gråspurv",
    "latin": "Passer domesticus",
    "sikkerhet": 94,
@@ -25,12 +43,30 @@
    ]
   },
   {
-   "nr": 2,
+   "nr": 3,
+   "norsk": "Gråsisik",
+   "latin": "Acanthis flammea",
+   "sikkerhet": 86,
+   "tid": "12:29–14:58",
+   "belegg": "2 økter",
+   "boks": [
+    924,
+    456,
+    1051,
+    583
+   ],
+   "merke": [
+    974,
+    587
+   ]
+  },
+  {
+   "nr": 4,
    "norsk": "Svartkråke",
    "latin": "Corvus corone",
    "sikkerhet": 78,
-   "tid": "09:28",
-   "belegg": "2 ggr",
+   "tid": "09:28–11:29",
+   "belegg": "3 økter",
    "boks": [
     632,
     557,
@@ -43,7 +79,7 @@
    ]
   },
   {
-   "nr": 3,
+   "nr": 5,
    "norsk": "Grønnfink",
    "latin": "Chloris chloris",
    "sikkerhet": 71,
@@ -61,7 +97,7 @@
    ]
   },
   {
-   "nr": 4,
+   "nr": 6,
    "norsk": "Kattugle",
    "latin": "Strix aluco",
    "sikkerhet": 70,
@@ -79,27 +115,29 @@
    ]
   },
   {
-   "nr": 5,
-   "norsk": "Skjære",
-   "latin": "Pica pica",
-   "sikkerhet": 69,
-   "tid": "08:58",
+   "nr": 7,
+   "norsk": "Blåmeis",
+   "latin": "Cyanistes caeruleus",
+   "sikkerhet": 70,
+   "tid": "10:28",
    "belegg": "1 ggr",
    "boks": [
-    592,
-    1144,
-    964,
-    1418
+    916,
+    54,
+    1039,
+    155
    ],
    "merke": [
-    675,
-    1386
+    964,
+    167
    ]
   }
  ],
  "ogsaa": [
+  "Flaggspett",
   "Pilfink",
   "Kanadagås",
+  "Fuglekonge",
   "Gråhegre",
   "Hubro"
  ],
@@ -108,6 +146,16 @@
   {"t": "06:40", "arter": [["Kattugle", "Strix aluco", 70]]},
   {"t": "07:57", "arter": []},
   {"t": "08:58", "arter": [["Gråspurv", "Passer domesticus", 94], ["Grønnfink", "Chloris chloris", 71], ["Skjære", "Pica pica", 69]]},
-  {"t": "09:28", "arter": [["Svartkråke", "Corvus corone", 78]]}
+  {"t": "09:28", "arter": [["Svartkråke", "Corvus corone", 78]]},
+  {"t": "09:58", "arter": [["Skjære", "Pica pica", 94]]},
+  {"t": "10:28", "arter": [["Skjære", "Pica pica", 89], ["Blåmeis", "Cyanistes caeruleus", 70]]},
+  {"t": "10:59", "arter": [["Skjære", "Pica pica", 85], ["Svartkråke", "Corvus corone", 75]]},
+  {"t": "11:29", "arter": [["Svartkråke", "Corvus corone", 75], ["Skjære", "Pica pica", 55]]},
+  {"t": "11:59", "arter": []},
+  {"t": "12:29", "arter": [["Gråsisik", "Acanthis flammea", 86], ["Skjære", "Pica pica", 72]]},
+  {"t": "12:59", "arter": [["Skjære", "Pica pica", 71]]},
+  {"t": "13:58", "arter": [["Skjære", "Pica pica", 71]]},
+  {"t": "14:58", "arter": []},
+  {"t": "15:58", "arter": []}
  ]
 }
