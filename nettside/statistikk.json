@@ -1,7 +1,7 @@
 {
  "fra": "2026-07-26",
- "til": "2026-12-05",
- "dager_med_opptak": 119,
+ "til": "2026-12-06",
+ "dager_med_opptak": 120,
  "terskel": 0.5,
  "arter": {
   "Pica pica": {
@@ -118,6 +118,12 @@
    "foerst": "2026-09-02",
    "sist": "2026-11-09"
   },
+  "Strix aluco": {
+   "dager": 5,
+   "beste": 0.81,
+   "foerst": "2026-08-19",
+   "sist": "2026-12-06"
+  },
   "Strix uralensis": {
    "dager": 5,
    "beste": 0.81,
@@ -147,12 +153,6 @@
    "beste": 0.96,
    "foerst": "2026-09-09",
    "sist": "2026-12-05"
-  },
-  "Strix aluco": {
-   "dager": 4,
-   "beste": 0.81,
-   "foerst": "2026-08-19",
-   "sist": "2026-09-24"
   },
   "Loxia leucoptera": {
    "dager": 3,
