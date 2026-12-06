@@ -5,16 +5,16 @@
  "terskel": 0.5,
  "arter": {
   "Pica pica": {
-   "dager": 67,
+   "dager": 68,
    "beste": 1.0,
    "foerst": "2026-07-27",
-   "sist": "2026-12-04"
+   "sist": "2026-12-06"
   },
   "Chloris chloris": {
-   "dager": 42,
+   "dager": 43,
    "beste": 0.99,
    "foerst": "2026-07-27",
-   "sist": "2026-12-02"
+   "sist": "2026-12-06"
   },
   "Parus major": {
    "dager": 37,
@@ -112,6 +112,12 @@
    "foerst": "2026-07-28",
    "sist": "2026-12-04"
   },
+  "Corvus corone": {
+   "dager": 6,
+   "beste": 0.79,
+   "foerst": "2026-11-08",
+   "sist": "2026-12-06"
+  },
   "Periparus ater": {
    "dager": 6,
    "beste": 0.77,
@@ -142,29 +148,23 @@
    "foerst": "2026-08-21",
    "sist": "2026-11-27"
   },
-  "Corvus corone": {
-   "dager": 5,
-   "beste": 0.71,
-   "foerst": "2026-11-08",
-   "sist": "2026-12-04"
-  },
   "Regulus regulus": {
    "dager": 4,
    "beste": 0.96,
    "foerst": "2026-09-09",
    "sist": "2026-12-05"
   },
+  "Passer domesticus": {
+   "dager": 4,
+   "beste": 0.94,
+   "foerst": "2026-10-04",
+   "sist": "2026-12-06"
+  },
   "Loxia leucoptera": {
    "dager": 3,
    "beste": 0.73,
    "foerst": "2026-09-11",
    "sist": "2026-11-15"
-  },
-  "Passer domesticus": {
-   "dager": 3,
-   "beste": 0.7,
-   "foerst": "2026-10-04",
-   "sist": "2026-12-05"
   },
   "Phoenicurus phoenicurus": {
    "dager": 3,

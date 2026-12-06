@@ -1,35 +1,113 @@
 {
  "dato": "2026-12-06",
- "tegnet": "07:07",
- "periode": "06:40–06:40",
- "opptak": 1,
- "vaer": "Klarvær · 0° · 1 m/s",
- "antall_arter": 2,
+ "tegnet": "09:37",
+ "periode": "06:40–09:28",
+ "opptak": 4,
+ "vaer": "Klarvær · -1° · 1 m/s",
+ "antall_arter": 9,
  "hoert": [
   {
    "nr": 1,
+   "norsk": "Gråspurv",
+   "latin": "Passer domesticus",
+   "sikkerhet": 94,
+   "tid": "08:58",
+   "belegg": "5 ggr",
+   "boks": [
+    273,
+    1251,
+    459,
+    1387
+   ],
+   "merke": [
+    314,
+    1386
+   ]
+  },
+  {
+   "nr": 2,
+   "norsk": "Svartkråke",
+   "latin": "Corvus corone",
+   "sikkerhet": 78,
+   "tid": "09:28",
+   "belegg": "2 ggr",
+   "boks": [
+    632,
+    557,
+    809,
+    731
+   ],
+   "merke": [
+    596,
+    731
+   ]
+  },
+  {
+   "nr": 3,
+   "norsk": "Grønnfink",
+   "latin": "Chloris chloris",
+   "sikkerhet": 71,
+   "tid": "08:58",
+   "belegg": "4 ggr",
+   "boks": [
+    974,
+    574,
+    1130,
+    691
+   ],
+   "merke": [
+    999,
+    698
+   ]
+  },
+  {
+   "nr": 4,
    "norsk": "Kattugle",
    "latin": "Strix aluco",
    "sikkerhet": 70,
    "tid": "06:40",
    "belegg": "1 ggr",
    "boks": [
-    592,
-    1066,
-    821,
-    1411
+    830,
+    775,
+    1031,
+    1078
    ],
    "merke": [
-    705,
-    1380
+    864,
+    1052
+   ]
+  },
+  {
+   "nr": 5,
+   "norsk": "Skjære",
+   "latin": "Pica pica",
+   "sikkerhet": 69,
+   "tid": "08:58",
+   "belegg": "1 ggr",
+   "boks": [
+    592,
+    1144,
+    964,
+    1418
+   ],
+   "merke": [
+    675,
+    1386
    ]
   }
  ],
  "ogsaa": [
+  "Pilfink",
+  "Kanadagås",
+  "Gråhegre",
   "Hubro"
  ],
  "bilde": "2026-12-06.png",
  "doegn": [
-  {"t": "06:40", "arter": [["Kattugle", "Strix aluco", 70]]}
+  {"t": "06:40", "arter": [["Kattugle", "Strix aluco", 70]]},
+  {"t": "07:57", "arter": []},
+  {"t": "08:58", "arter": [["Gråspurv", "Passer domesticus", 94], ["Grønnfink", "Chloris chloris", 71], ["Skjære", "Pica pica", 69]]},
+  {"t": "09:28", "arter": [["Svartkråke", "Corvus corone", 78]]}
  ]
 }
