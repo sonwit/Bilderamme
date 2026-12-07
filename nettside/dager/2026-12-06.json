@@ -1,10 +1,10 @@
 {
  "dato": "2026-12-06",
- "tegnet": "16:00",
- "periode": "06:40–15:58",
- "opptak": 14,
- "vaer": "Klarvær · 0° · 2 m/s",
- "antall_arter": 13,
+ "tegnet": "07:08",
+ "periode": "06:40–20:58",
+ "opptak": 19,
+ "vaer": "Overskyet · -1° · 4 m/s",
+ "antall_arter": 14,
  "hoert": [
   {
    "nr": 1,
@@ -50,14 +50,14 @@
    "tid": "12:29–14:58",
    "belegg": "2 økter",
    "boks": [
-    924,
-    456,
-    1051,
-    583
+    684,
+    118,
+    796,
+    191
    ],
    "merke": [
-    974,
-    587
+    648,
+    191
    ]
   },
   {
@@ -86,10 +86,28 @@
    "tid": "08:58",
    "belegg": "4 ggr",
    "boks": [
-    974,
-    574,
-    1130,
-    691
+    910,
+    49,
+    1057,
+    159
+   ],
+   "merke": [
+    964,
+    167
+   ]
+  },
+  {
+   "nr": 6,
+   "norsk": "Perleugle",
+   "latin": "Aegolius funereus",
+   "sikkerhet": 71,
+   "tid": "17:58–19:57",
+   "belegg": "3 økter",
+   "boks": [
+    978,
+    485,
+    1126,
+    701
    ],
    "merke": [
     999,
@@ -97,12 +115,12 @@
    ]
   },
   {
-   "nr": 6,
+   "nr": 7,
    "norsk": "Kattugle",
    "latin": "Strix aluco",
    "sikkerhet": 70,
-   "tid": "06:40",
-   "belegg": "1 ggr",
+   "tid": "06:40–19:57",
+   "belegg": "3 økter",
    "boks": [
     830,
     775,
@@ -115,22 +133,11 @@
    ]
   },
   {
-   "nr": 7,
    "norsk": "Blåmeis",
    "latin": "Cyanistes caeruleus",
    "sikkerhet": 70,
    "tid": "10:28",
-   "belegg": "1 ggr",
-   "boks": [
-    916,
-    54,
-    1039,
-    155
-   ],
-   "merke": [
-    964,
-    167
-   ]
+   "belegg": "1 ggr"
   }
  ],
  "ogsaa": [
@@ -156,6 +163,11 @@
   {"t": "12:59", "arter": [["Skjære", "Pica pica", 71]]},
   {"t": "13:58", "arter": [["Skjære", "Pica pica", 71]]},
   {"t": "14:58", "arter": []},
-  {"t": "15:58", "arter": []}
+  {"t": "15:58", "arter": []},
+  {"t": "16:57", "arter": []},
+  {"t": "17:58", "arter": [["Perleugle", "Aegolius funereus", 71]]},
+  {"t": "18:58", "arter": [["Kattugle", "Strix aluco", 60]]},
+  {"t": "19:57", "arter": []},
+  {"t": "20:58", "arter": []}
  ]
 }
