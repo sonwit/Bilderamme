@@ -1,36 +1,104 @@
 {
  "dato": "2026-12-07",
- "tegnet": "09:37",
- "periode": "07:38–09:29",
- "opptak": 4,
- "vaer": "Lettskyet · -1° · 3 m/s",
- "antall_arter": 1,
+ "tegnet": "16:00",
+ "periode": "07:38–15:58",
+ "opptak": 14,
+ "vaer": "Klarvær · 0° · 3 m/s",
+ "antall_arter": 7,
  "hoert": [
   {
    "nr": 1,
+   "norsk": "Svartkråke",
+   "latin": "Corvus corone",
+   "sikkerhet": 85,
+   "tid": "10:59",
+   "belegg": "1 ggr",
+   "boks": [
+    632,
+    557,
+    809,
+    731
+   ],
+   "merke": [
+    596,
+    731
+   ]
+  },
+  {
+   "nr": 2,
+   "norsk": "Blåmeis",
+   "latin": "Cyanistes caeruleus",
+   "sikkerhet": 78,
+   "tid": "11:29",
+   "belegg": "1 ggr",
+   "boks": [
+    855,
+    924,
+    997,
+    1041
+   ],
+   "merke": [
+    864,
+    1052
+   ]
+  },
+  {
+   "nr": 3,
    "norsk": "Pilfink",
    "latin": "Passer montanus",
    "sikkerhet": 74,
    "tid": "08:58",
    "belegg": "2 ggr",
    "boks": [
-    636,
-    1217,
-    805,
-    1370
+    289,
+    1227,
+    450,
+    1373
    ],
    "merke": [
-    664,
-    1382
+    314,
+    1386
+   ]
+  },
+  {
+   "nr": 4,
+   "norsk": "Kattugle",
+   "latin": "Strix aluco",
+   "sikkerhet": 33,
+   "tid": "09:59–12:29",
+   "belegg": "5 økter",
+   "boks": [
+    592,
+    1066,
+    821,
+    1411
+   ],
+   "merke": [
+    705,
+    1380
    ]
   }
  ],
- "ogsaa": [],
+ "ogsaa": [
+  "Rødvingetrost",
+  "Rødstrupe",
+  "Tundra Swan"
+ ],
  "bilde": "2026-12-07.png",
  "doegn": [
   {"t": "07:38", "arter": []},
   {"t": "07:59", "arter": []},
   {"t": "08:58", "arter": [["Pilfink", "Passer montanus", 74]]},
-  {"t": "09:29", "arter": []}
+  {"t": "09:29", "arter": []},
+  {"t": "09:59", "arter": []},
+  {"t": "10:29", "arter": []},
+  {"t": "10:59", "arter": [["Svartkråke", "Corvus corone", 85]]},
+  {"t": "11:29", "arter": [["Blåmeis", "Cyanistes caeruleus", 78]]},
+  {"t": "11:59", "arter": []},
+  {"t": "12:29", "arter": []},
+  {"t": "12:59", "arter": []},
+  {"t": "13:58", "arter": []},
+  {"t": "14:58", "arter": []},
+  {"t": "15:58", "arter": []}
  ]
 }

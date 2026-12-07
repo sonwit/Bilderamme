@@ -53,10 +53,10 @@
    "sist": "2026-12-04"
   },
   "Cyanistes caeruleus": {
-   "dager": 18,
+   "dager": 19,
    "beste": 0.95,
    "foerst": "2026-08-26",
-   "sist": "2026-12-06"
+   "sist": "2026-12-07"
   },
   "Turdus pilaris": {
    "dager": 11,
@@ -94,6 +94,12 @@
    "foerst": "2026-08-07",
    "sist": "2026-11-27"
   },
+  "Corvus corone": {
+   "dager": 7,
+   "beste": 0.85,
+   "foerst": "2026-11-08",
+   "sist": "2026-12-07"
+  },
   "Phylloscopus collybita": {
    "dager": 6,
    "beste": 1.0,
@@ -112,23 +118,17 @@
    "foerst": "2026-07-28",
    "sist": "2026-12-04"
   },
-  "Corvus corone": {
+  "Strix aluco": {
    "dager": 6,
-   "beste": 0.79,
-   "foerst": "2026-11-08",
-   "sist": "2026-12-06"
+   "beste": 0.81,
+   "foerst": "2026-08-19",
+   "sist": "2026-12-07"
   },
   "Periparus ater": {
    "dager": 6,
    "beste": 0.77,
    "foerst": "2026-09-02",
    "sist": "2026-11-09"
-  },
-  "Strix aluco": {
-   "dager": 5,
-   "beste": 0.81,
-   "foerst": "2026-08-19",
-   "sist": "2026-12-06"
   },
   "Strix uralensis": {
    "dager": 5,
