@@ -1,7 +1,7 @@
 {
  "fra": "2026-07-26",
- "til": "2026-12-06",
- "dager_med_opptak": 120,
+ "til": "2026-12-07",
+ "dager_med_opptak": 121,
  "terskel": 0.5,
  "arter": {
   "Pica pica": {
@@ -29,10 +29,10 @@
    "sist": "2026-11-28"
   },
   "Passer montanus": {
-   "dager": 26,
+   "dager": 27,
    "beste": 0.94,
    "foerst": "2026-09-25",
-   "sist": "2026-12-05"
+   "sist": "2026-12-07"
   },
   "Pyrrhula pyrrhula": {
    "dager": 23,
