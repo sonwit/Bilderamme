@@ -1,7 +1,7 @@
 {
  "fra": "2026-07-26",
- "til": "2026-12-08",
- "dager_med_opptak": 122,
+ "til": "2026-12-09",
+ "dager_med_opptak": 123,
  "terskel": 0.5,
  "arter": {
   "Pica pica": {
@@ -11,10 +11,10 @@
    "sist": "2026-12-06"
   },
   "Chloris chloris": {
-   "dager": 44,
+   "dager": 45,
    "beste": 0.99,
    "foerst": "2026-07-27",
-   "sist": "2026-12-08"
+   "sist": "2026-12-09"
   },
   "Parus major": {
    "dager": 37,
@@ -64,6 +64,12 @@
    "foerst": "2026-08-25",
    "sist": "2026-11-10"
   },
+  "Fringilla coelebs": {
+   "dager": 9,
+   "beste": 0.86,
+   "foerst": "2026-08-26",
+   "sist": "2026-12-09"
+  },
   "Corvus cornix": {
    "dager": 9,
    "beste": 0.84,
@@ -87,12 +93,6 @@
    "beste": 0.99,
    "foerst": "2026-09-01",
    "sist": "2026-11-09"
-  },
-  "Fringilla coelebs": {
-   "dager": 8,
-   "beste": 0.86,
-   "foerst": "2026-08-26",
-   "sist": "2026-11-23"
   },
   "Corvus corone": {
    "dager": 7,

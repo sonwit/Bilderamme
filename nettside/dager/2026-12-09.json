@@ -1,0 +1,57 @@
+{
+ "dato": "2026-12-09",
+ "tegnet": "09:37",
+ "periode": "07:39–09:29",
+ "opptak": 4,
+ "vaer": "Lett snø · -2° · 1 m/s",
+ "antall_arter": 4,
+ "hoert": [
+  {
+   "nr": 1,
+   "norsk": "Grønnfink",
+   "latin": "Chloris chloris",
+   "sikkerhet": 92,
+   "tid": "08:58",
+   "belegg": "6 ggr",
+   "boks": [
+    582,
+    1232,
+    776,
+    1377
+   ],
+   "merke": [
+    664,
+    1382
+   ]
+  },
+  {
+   "nr": 2,
+   "norsk": "Bokfink",
+   "latin": "Fringilla coelebs",
+   "sikkerhet": 64,
+   "tid": "09:29",
+   "belegg": "2 ggr",
+   "boks": [
+    253,
+    1228,
+    407,
+    1392
+   ],
+   "merke": [
+    314,
+    1386
+   ]
+  }
+ ],
+ "ogsaa": [
+  "Kjøttmeis",
+  "Rødvingetrost"
+ ],
+ "bilde": "2026-12-09.png",
+ "doegn": [
+  {"t": "07:39", "arter": []},
+  {"t": "07:59", "arter": []},
+  {"t": "08:58", "arter": [["Grønnfink", "Chloris chloris", 92]]},
+  {"t": "09:29", "arter": [["Bokfink", "Fringilla coelebs", 64]]}
+ ]
+}
