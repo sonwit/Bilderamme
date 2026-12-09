@@ -1,23 +1,23 @@
 {
  "dato": "2026-12-09",
- "tegnet": "09:37",
- "periode": "07:39–09:29",
- "opptak": 4,
- "vaer": "Lett snø · -2° · 1 m/s",
- "antall_arter": 4,
+ "tegnet": "16:00",
+ "periode": "07:39–15:58",
+ "opptak": 14,
+ "vaer": "Tåke · 0° · 3 m/s",
+ "antall_arter": 8,
  "hoert": [
   {
    "nr": 1,
-   "norsk": "Grønnfink",
-   "latin": "Chloris chloris",
-   "sikkerhet": 92,
-   "tid": "08:58",
-   "belegg": "6 ggr",
+   "norsk": "Dompap",
+   "latin": "Pyrrhula pyrrhula",
+   "sikkerhet": 99,
+   "tid": "09:59–10:29",
+   "belegg": "2 økter",
    "boks": [
-    582,
-    1232,
-    776,
-    1377
+    592,
+    1211,
+    757,
+    1395
    ],
    "merke": [
     664,
@@ -26,32 +26,114 @@
   },
   {
    "nr": 2,
+   "norsk": "Grønnfink",
+   "latin": "Chloris chloris",
+   "sikkerhet": 92,
+   "tid": "08:58",
+   "belegg": "6 ggr",
+   "boks": [
+    238,
+    1242,
+    422,
+    1380
+   ],
+   "merke": [
+    314,
+    1386
+   ]
+  },
+  {
+   "nr": 3,
+   "norsk": "Fuglekonge",
+   "latin": "Regulus regulus",
+   "sikkerhet": 83,
+   "tid": "09:59–11:29",
+   "belegg": "2 økter",
+   "boks": [
+    963,
+    85,
+    1067,
+    168
+   ],
+   "merke": [
+    964,
+    167
+   ]
+  },
+  {
+   "nr": 4,
+   "norsk": "Kjøttmeis",
+   "latin": "Parus major",
+   "sikkerhet": 75,
+   "tid": "09:29–11:59",
+   "belegg": "3 økter",
+   "boks": [
+    940,
+    579,
+    1086,
+    693
+   ],
+   "merke": [
+    999,
+    698
+   ]
+  },
+  {
+   "nr": 5,
+   "norsk": "Blåmeis",
+   "latin": "Cyanistes caeruleus",
+   "sikkerhet": 74,
+   "tid": "11:59–13:58",
+   "belegg": "2 økter",
+   "boks": [
+    968,
+    465,
+    1102,
+    575
+   ],
+   "merke": [
+    974,
+    587
+   ]
+  },
+  {
+   "nr": 6,
    "norsk": "Bokfink",
    "latin": "Fringilla coelebs",
    "sikkerhet": 64,
    "tid": "09:29",
    "belegg": "2 ggr",
    "boks": [
-    253,
-    1228,
-    407,
-    1392
+    847,
+    904,
+    990,
+    1056
    ],
    "merke": [
-    314,
-    1386
+    864,
+    1052
    ]
   }
  ],
  "ogsaa": [
-  "Kjøttmeis",
-  "Rødvingetrost"
+  "Rødvingetrost",
+  "Linerle"
  ],
  "bilde": "2026-12-09.png",
  "doegn": [
   {"t": "07:39", "arter": []},
   {"t": "07:59", "arter": []},
   {"t": "08:58", "arter": [["Grønnfink", "Chloris chloris", 92]]},
-  {"t": "09:29", "arter": [["Bokfink", "Fringilla coelebs", 64]]}
+  {"t": "09:29", "arter": [["Bokfink", "Fringilla coelebs", 64]]},
+  {"t": "09:59", "arter": [["Dompap", "Pyrrhula pyrrhula", 97], ["Fuglekonge", "Regulus regulus", 51]]},
+  {"t": "10:29", "arter": [["Dompap", "Pyrrhula pyrrhula", 99]]},
+  {"t": "10:59", "arter": [["Kjøttmeis", "Parus major", 75]]},
+  {"t": "11:29", "arter": [["Fuglekonge", "Regulus regulus", 83]]},
+  {"t": "11:59", "arter": []},
+  {"t": "12:29", "arter": []},
+  {"t": "12:59", "arter": []},
+  {"t": "13:58", "arter": [["Blåmeis", "Cyanistes caeruleus", 74]]},
+  {"t": "14:58", "arter": []},
+  {"t": "15:58", "arter": []}
  ]
 }

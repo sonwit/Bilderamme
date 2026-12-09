@@ -17,10 +17,10 @@
    "sist": "2026-12-09"
   },
   "Parus major": {
-   "dager": 37,
+   "dager": 38,
    "beste": 0.99,
    "foerst": "2026-08-03",
-   "sist": "2026-12-04"
+   "sist": "2026-12-09"
   },
   "Dryobates minor": {
    "dager": 30,
@@ -34,17 +34,17 @@
    "foerst": "2026-09-25",
    "sist": "2026-12-07"
   },
+  "Pyrrhula pyrrhula": {
+   "dager": 24,
+   "beste": 0.99,
+   "foerst": "2026-09-08",
+   "sist": "2026-12-09"
+  },
   "Acanthis flammea": {
    "dager": 24,
    "beste": 0.98,
    "foerst": "2026-08-27",
    "sist": "2026-12-08"
-  },
-  "Pyrrhula pyrrhula": {
-   "dager": 23,
-   "beste": 0.99,
-   "foerst": "2026-09-08",
-   "sist": "2026-11-30"
   },
   "Spinus spinus": {
    "dager": 20,
@@ -53,10 +53,10 @@
    "sist": "2026-12-04"
   },
   "Cyanistes caeruleus": {
-   "dager": 19,
+   "dager": 20,
    "beste": 0.95,
    "foerst": "2026-08-26",
-   "sist": "2026-12-07"
+   "sist": "2026-12-09"
   },
   "Turdus pilaris": {
    "dager": 11,
@@ -130,6 +130,12 @@
    "foerst": "2026-09-02",
    "sist": "2026-11-09"
   },
+  "Regulus regulus": {
+   "dager": 5,
+   "beste": 0.96,
+   "foerst": "2026-09-09",
+   "sist": "2026-12-09"
+  },
   "Strix uralensis": {
    "dager": 5,
    "beste": 0.81,
@@ -147,12 +153,6 @@
    "beste": 0.78,
    "foerst": "2026-08-21",
    "sist": "2026-11-27"
-  },
-  "Regulus regulus": {
-   "dager": 4,
-   "beste": 0.96,
-   "foerst": "2026-09-09",
-   "sist": "2026-12-05"
   },
   "Passer domesticus": {
    "dager": 4,
