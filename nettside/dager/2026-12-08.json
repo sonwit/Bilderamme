@@ -1,9 +1,9 @@
 {
  "dato": "2026-12-08",
- "tegnet": "16:01",
- "periode": "07:39–15:57",
- "opptak": 14,
- "vaer": "Delvis skyet · -1° · 1 m/s",
+ "tegnet": "07:07",
+ "periode": "07:39–20:57",
+ "opptak": 19,
+ "vaer": "Snø · -2° · 1 m/s",
  "antall_arter": 6,
  "hoert": [
   {
@@ -98,6 +98,11 @@
   {"t": "12:59", "arter": []},
   {"t": "13:58", "arter": [["Gråsisik", "Acanthis flammea", 97], ["Grønnfink", "Chloris chloris", 88]]},
   {"t": "14:58", "arter": [["Flaggspett", "Dendrocopos major", 82]]},
-  {"t": "15:57", "arter": []}
+  {"t": "15:57", "arter": []},
+  {"t": "16:58", "arter": []},
+  {"t": "17:58", "arter": []},
+  {"t": "18:58", "arter": []},
+  {"t": "19:58", "arter": []},
+  {"t": "20:57", "arter": []}
  ]
 }
