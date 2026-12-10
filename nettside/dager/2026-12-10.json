@@ -1,10 +1,10 @@
 {
  "dato": "2026-12-10",
- "tegnet": "09:38",
- "periode": "07:36–09:28",
- "opptak": 4,
+ "tegnet": "16:00",
+ "periode": "07:36–15:57",
+ "opptak": 14,
  "vaer": "Klarvær · -5° · 2 m/s",
- "antall_arter": 3,
+ "antall_arter": 7,
  "hoert": [
   {
    "nr": 1,
@@ -14,10 +14,64 @@
    "tid": "08:58",
    "belegg": "1 ggr",
    "boks": [
-    834,
-    918,
-    1003,
-    1045
+    974,
+    574,
+    1130,
+    691
+   ],
+   "merke": [
+    999,
+    698
+   ]
+  },
+  {
+   "nr": 2,
+   "norsk": "Svartkråke",
+   "latin": "Corvus corone",
+   "sikkerhet": 75,
+   "tid": "10:59–12:59",
+   "belegg": "2 økter",
+   "boks": [
+    632,
+    557,
+    809,
+    731
+   ],
+   "merke": [
+    596,
+    731
+   ]
+  },
+  {
+   "nr": 3,
+   "norsk": "Hubro",
+   "latin": "Bubo bubo",
+   "sikkerhet": 53,
+   "tid": "09:58",
+   "belegg": "1 ggr",
+   "boks": [
+    592,
+    1045,
+    895,
+    1400
+   ],
+   "merke": [
+    738,
+    1386
+   ]
+  },
+  {
+   "nr": 4,
+   "norsk": "Ringdue",
+   "latin": "Columba palumbus",
+   "sikkerhet": 51,
+   "tid": "07:59",
+   "belegg": "1 ggr",
+   "boks": [
+    798,
+    797,
+    1079,
+    1055
    ],
    "merke": [
     864,
@@ -25,25 +79,7 @@
    ]
   },
   {
-   "nr": 2,
-   "norsk": "Ringdue",
-   "latin": "Columba palumbus",
-   "sikkerhet": 51,
-   "tid": "07:59",
-   "belegg": "1 ggr",
-   "boks": [
-    592,
-    1116,
-    911,
-    1409
-   ],
-   "merke": [
-    759,
-    1404
-   ]
-  },
-  {
-   "nr": 3,
+   "nr": 5,
    "norsk": "Flaggspett",
    "latin": "Dendrocopos major",
    "sikkerhet": 33,
@@ -61,12 +97,25 @@
    ]
   }
  ],
- "ogsaa": [],
+ "ogsaa": [
+  "Skjære",
+  "Kråke"
+ ],
  "bilde": "2026-12-10.png",
  "doegn": [
   {"t": "07:36", "arter": []},
   {"t": "07:59", "arter": [["Ringdue", "Columba palumbus", 51]]},
   {"t": "08:58", "arter": [["Grønnfink", "Chloris chloris", 84]]},
-  {"t": "09:28", "arter": []}
+  {"t": "09:28", "arter": []},
+  {"t": "09:58", "arter": [["Hubro", "Bubo bubo", 53]]},
+  {"t": "10:29", "arter": []},
+  {"t": "10:59", "arter": [["Svartkråke", "Corvus corone", 75]]},
+  {"t": "11:29", "arter": []},
+  {"t": "11:59", "arter": []},
+  {"t": "12:29", "arter": []},
+  {"t": "12:59", "arter": [["Svartkråke", "Corvus corone", 75]]},
+  {"t": "13:58", "arter": []},
+  {"t": "14:58", "arter": []},
+  {"t": "15:57", "arter": []}
  ]
 }

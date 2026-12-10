@@ -95,10 +95,16 @@
    "sist": "2026-11-09"
   },
   "Corvus corone": {
-   "dager": 7,
+   "dager": 8,
    "beste": 0.85,
    "foerst": "2026-11-08",
-   "sist": "2026-12-07"
+   "sist": "2026-12-10"
+  },
+  "Bubo bubo": {
+   "dager": 7,
+   "beste": 0.78,
+   "foerst": "2026-08-21",
+   "sist": "2026-12-10"
   },
   "Phylloscopus collybita": {
    "dager": 6,
@@ -123,12 +129,6 @@
    "beste": 0.81,
    "foerst": "2026-08-19",
    "sist": "2026-12-07"
-  },
-  "Bubo bubo": {
-   "dager": 6,
-   "beste": 0.78,
-   "foerst": "2026-08-21",
-   "sist": "2026-12-09"
   },
   "Periparus ater": {
    "dager": 6,
