@@ -1,0 +1,72 @@
+{
+ "dato": "2026-12-10",
+ "tegnet": "09:38",
+ "periode": "07:36–09:28",
+ "opptak": 4,
+ "vaer": "Klarvær · -5° · 2 m/s",
+ "antall_arter": 3,
+ "hoert": [
+  {
+   "nr": 1,
+   "norsk": "Grønnfink",
+   "latin": "Chloris chloris",
+   "sikkerhet": 84,
+   "tid": "08:58",
+   "belegg": "1 ggr",
+   "boks": [
+    834,
+    918,
+    1003,
+    1045
+   ],
+   "merke": [
+    864,
+    1052
+   ]
+  },
+  {
+   "nr": 2,
+   "norsk": "Ringdue",
+   "latin": "Columba palumbus",
+   "sikkerhet": 51,
+   "tid": "07:59",
+   "belegg": "1 ggr",
+   "boks": [
+    592,
+    1116,
+    911,
+    1409
+   ],
+   "merke": [
+    759,
+    1404
+   ]
+  },
+  {
+   "nr": 3,
+   "norsk": "Flaggspett",
+   "latin": "Dendrocopos major",
+   "sikkerhet": 33,
+   "tid": "08:58–09:28",
+   "belegg": "2 økter",
+   "boks": [
+    330,
+    1238,
+    435,
+    1481
+   ],
+   "merke": [
+    314,
+    1386
+   ]
+  }
+ ],
+ "ogsaa": [],
+ "bilde": "2026-12-10.png",
+ "doegn": [
+  {"t": "07:36", "arter": []},
+  {"t": "07:59", "arter": [["Ringdue", "Columba palumbus", 51]]},
+  {"t": "08:58", "arter": [["Grønnfink", "Chloris chloris", 84]]},
+  {"t": "09:28", "arter": []}
+ ]
+}

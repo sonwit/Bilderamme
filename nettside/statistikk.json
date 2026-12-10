@@ -1,7 +1,7 @@
 {
  "fra": "2026-07-26",
- "til": "2026-12-09",
- "dager_med_opptak": 123,
+ "til": "2026-12-10",
+ "dager_med_opptak": 124,
  "terskel": 0.5,
  "arter": {
   "Pica pica": {
@@ -11,10 +11,10 @@
    "sist": "2026-12-06"
   },
   "Chloris chloris": {
-   "dager": 45,
+   "dager": 46,
    "beste": 0.99,
    "foerst": "2026-07-27",
-   "sist": "2026-12-09"
+   "sist": "2026-12-10"
   },
   "Parus major": {
    "dager": 38,
@@ -64,6 +64,12 @@
    "foerst": "2026-08-25",
    "sist": "2026-11-10"
   },
+  "Dendrocopos major": {
+   "dager": 10,
+   "beste": 0.82,
+   "foerst": "2026-08-07",
+   "sist": "2026-12-10"
+  },
   "Fringilla coelebs": {
    "dager": 9,
    "beste": 0.86,
@@ -75,12 +81,6 @@
    "beste": 0.84,
    "foerst": "2026-08-29",
    "sist": "2026-11-28"
-  },
-  "Dendrocopos major": {
-   "dager": 9,
-   "beste": 0.82,
-   "foerst": "2026-08-07",
-   "sist": "2026-12-08"
   },
   "Sitta europaea": {
    "dager": 8,
@@ -160,6 +160,12 @@
    "foerst": "2026-10-04",
    "sist": "2026-12-06"
   },
+  "Columba palumbus": {
+   "dager": 4,
+   "beste": 0.59,
+   "foerst": "2026-08-04",
+   "sist": "2026-12-10"
+  },
   "Loxia leucoptera": {
    "dager": 3,
    "beste": 0.73,
@@ -177,12 +183,6 @@
    "beste": 0.62,
    "foerst": "2026-09-25",
    "sist": "2026-11-25"
-  },
-  "Columba palumbus": {
-   "dager": 3,
-   "beste": 0.59,
-   "foerst": "2026-08-04",
-   "sist": "2026-09-03"
   },
   "Lophophanes cristatus": {
    "dager": 2,
