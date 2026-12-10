@@ -124,6 +124,12 @@
    "foerst": "2026-08-19",
    "sist": "2026-12-07"
   },
+  "Bubo bubo": {
+   "dager": 6,
+   "beste": 0.78,
+   "foerst": "2026-08-21",
+   "sist": "2026-12-09"
+  },
   "Periparus ater": {
    "dager": 6,
    "beste": 0.77,
@@ -147,12 +153,6 @@
    "beste": 0.8,
    "foerst": "2026-08-27",
    "sist": "2026-11-09"
-  },
-  "Bubo bubo": {
-   "dager": 5,
-   "beste": 0.78,
-   "foerst": "2026-08-21",
-   "sist": "2026-11-27"
   },
   "Passer domesticus": {
    "dager": 4,
