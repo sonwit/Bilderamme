@@ -1,9 +1,9 @@
 {
  "dato": "2026-12-10",
- "tegnet": "16:00",
- "periode": "07:36–15:57",
- "opptak": 14,
- "vaer": "Klarvær · -5° · 2 m/s",
+ "tegnet": "07:07",
+ "periode": "07:36–20:57",
+ "opptak": 19,
+ "vaer": "Klarvær · -5° · 5 m/s",
  "antall_arter": 7,
  "hoert": [
   {
@@ -116,6 +116,11 @@
   {"t": "12:59", "arter": [["Svartkråke", "Corvus corone", 75]]},
   {"t": "13:58", "arter": []},
   {"t": "14:58", "arter": []},
-  {"t": "15:57", "arter": []}
+  {"t": "15:57", "arter": []},
+  {"t": "16:57", "arter": []},
+  {"t": "17:57", "arter": []},
+  {"t": "18:57", "arter": []},
+  {"t": "19:57", "arter": []},
+  {"t": "20:57", "arter": []}
  ]
 }
