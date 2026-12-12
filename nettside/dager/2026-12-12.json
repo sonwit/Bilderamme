@@ -1,0 +1,57 @@
+{
+ "dato": "2026-12-12",
+ "tegnet": "09:37",
+ "periode": "07:38–09:28",
+ "opptak": 4,
+ "vaer": "Klarvær · -4° · 2 m/s",
+ "antall_arter": 4,
+ "hoert": [
+  {
+   "nr": 1,
+   "norsk": "Skjære",
+   "latin": "Pica pica",
+   "sikkerhet": 97,
+   "tid": "08:58–09:28",
+   "belegg": "2 økter",
+   "boks": [
+    592,
+    1144,
+    964,
+    1418
+   ],
+   "merke": [
+    675,
+    1386
+   ]
+  },
+  {
+   "nr": 2,
+   "norsk": "Svartkråke",
+   "latin": "Corvus corone",
+   "sikkerhet": 52,
+   "tid": "09:28",
+   "belegg": "3 ggr",
+   "boks": [
+    632,
+    557,
+    809,
+    731
+   ],
+   "merke": [
+    596,
+    731
+   ]
+  }
+ ],
+ "ogsaa": [
+  "Grågås",
+  "Fuglekonge"
+ ],
+ "bilde": "2026-12-12.png",
+ "doegn": [
+  {"t": "07:38", "arter": []},
+  {"t": "07:59", "arter": []},
+  {"t": "08:58", "arter": [["Skjære", "Pica pica", 94]]},
+  {"t": "09:28", "arter": [["Skjære", "Pica pica", 97], ["Svartkråke", "Corvus corone", 52]]}
+ ]
+}

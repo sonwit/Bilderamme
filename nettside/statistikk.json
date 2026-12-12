@@ -1,14 +1,14 @@
 {
  "fra": "2026-07-26",
- "til": "2026-12-11",
- "dager_med_opptak": 125,
+ "til": "2026-12-12",
+ "dager_med_opptak": 126,
  "terskel": 0.5,
  "arter": {
   "Pica pica": {
-   "dager": 69,
+   "dager": 70,
    "beste": 1.0,
    "foerst": "2026-07-27",
-   "sist": "2026-12-11"
+   "sist": "2026-12-12"
   },
   "Chloris chloris": {
    "dager": 46,
@@ -76,6 +76,12 @@
    "foerst": "2026-08-26",
    "sist": "2026-12-09"
   },
+  "Corvus corone": {
+   "dager": 9,
+   "beste": 0.85,
+   "foerst": "2026-11-08",
+   "sist": "2026-12-12"
+  },
   "Corvus cornix": {
    "dager": 9,
    "beste": 0.84,
@@ -93,12 +99,6 @@
    "beste": 0.99,
    "foerst": "2026-09-01",
    "sist": "2026-11-09"
-  },
-  "Corvus corone": {
-   "dager": 8,
-   "beste": 0.85,
-   "foerst": "2026-11-08",
-   "sist": "2026-12-10"
   },
   "Bubo bubo": {
    "dager": 7,
