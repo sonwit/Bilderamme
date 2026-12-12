@@ -112,6 +112,12 @@
    "foerst": "2026-09-05",
    "sist": "2026-10-03"
   },
+  "Regulus regulus": {
+   "dager": 6,
+   "beste": 0.99,
+   "foerst": "2026-09-09",
+   "sist": "2026-12-12"
+  },
   "Corvus monedula": {
    "dager": 6,
    "beste": 0.91,
@@ -135,12 +141,6 @@
    "beste": 0.77,
    "foerst": "2026-09-02",
    "sist": "2026-11-09"
-  },
-  "Regulus regulus": {
-   "dager": 5,
-   "beste": 0.96,
-   "foerst": "2026-09-09",
-   "sist": "2026-12-09"
   },
   "Strix uralensis": {
    "dager": 5,

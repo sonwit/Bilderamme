@@ -1,18 +1,36 @@
 {
  "dato": "2026-12-12",
- "tegnet": "09:37",
- "periode": "07:38–09:28",
- "opptak": 4,
- "vaer": "Klarvær · -4° · 2 m/s",
- "antall_arter": 4,
+ "tegnet": "16:00",
+ "periode": "07:38–15:57",
+ "opptak": 14,
+ "vaer": "Klarvær · -6° · 2 m/s",
+ "antall_arter": 7,
  "hoert": [
   {
    "nr": 1,
+   "norsk": "Fuglekonge",
+   "latin": "Regulus regulus",
+   "sikkerhet": 99,
+   "tid": "08:58–14:57",
+   "belegg": "3 økter",
+   "boks": [
+    303,
+    1286,
+    435,
+    1391
+   ],
+   "merke": [
+    314,
+    1386
+   ]
+  },
+  {
+   "nr": 2,
    "norsk": "Skjære",
    "latin": "Pica pica",
    "sikkerhet": 97,
-   "tid": "08:58–09:28",
-   "belegg": "2 økter",
+   "tid": "08:58–10:29",
+   "belegg": "4 økter",
    "boks": [
     592,
     1144,
@@ -25,7 +43,7 @@
    ]
   },
   {
-   "nr": 2,
+   "nr": 3,
    "norsk": "Svartkråke",
    "latin": "Corvus corone",
    "sikkerhet": 52,
@@ -44,14 +62,26 @@
   }
  ],
  "ogsaa": [
+  "Grønnfink",
   "Grågås",
-  "Fuglekonge"
+  "Flaggspett",
+  "Pilfink"
  ],
  "bilde": "2026-12-12.png",
  "doegn": [
   {"t": "07:38", "arter": []},
   {"t": "07:59", "arter": []},
   {"t": "08:58", "arter": [["Skjære", "Pica pica", 94]]},
-  {"t": "09:28", "arter": [["Skjære", "Pica pica", 97], ["Svartkråke", "Corvus corone", 52]]}
+  {"t": "09:28", "arter": [["Skjære", "Pica pica", 97], ["Svartkråke", "Corvus corone", 52]]},
+  {"t": "09:59", "arter": [["Skjære", "Pica pica", 86]]},
+  {"t": "10:29", "arter": [["Skjære", "Pica pica", 86]]},
+  {"t": "10:59", "arter": []},
+  {"t": "11:29", "arter": []},
+  {"t": "11:59", "arter": []},
+  {"t": "12:29", "arter": []},
+  {"t": "12:59", "arter": []},
+  {"t": "13:58", "arter": [["Fuglekonge", "Regulus regulus", 99]]},
+  {"t": "14:57", "arter": [["Fuglekonge", "Regulus regulus", 62]]},
+  {"t": "15:57", "arter": []}
  ]
 }
