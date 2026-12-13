@@ -5,10 +5,10 @@
  "terskel": 0.5,
  "arter": {
   "Pica pica": {
-   "dager": 70,
+   "dager": 71,
    "beste": 1.0,
    "foerst": "2026-07-27",
-   "sist": "2026-12-12"
+   "sist": "2026-12-13"
   },
   "Chloris chloris": {
    "dager": 47,
@@ -17,10 +17,10 @@
    "sist": "2026-12-13"
   },
   "Parus major": {
-   "dager": 38,
+   "dager": 39,
    "beste": 0.99,
    "foerst": "2026-08-03",
-   "sist": "2026-12-09"
+   "sist": "2026-12-13"
   },
   "Dryobates minor": {
    "dager": 31,
@@ -41,10 +41,10 @@
    "sist": "2026-12-11"
   },
   "Acanthis flammea": {
-   "dager": 24,
+   "dager": 25,
    "beste": 0.98,
    "foerst": "2026-08-27",
-   "sist": "2026-12-08"
+   "sist": "2026-12-13"
   },
   "Spinus spinus": {
    "dager": 20,
