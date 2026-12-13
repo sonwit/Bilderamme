@@ -1,0 +1,39 @@
+{
+ "dato": "2026-12-13",
+ "tegnet": "09:37",
+ "periode": "07:36–09:28",
+ "opptak": 4,
+ "vaer": "Klarvær · -11° · 2 m/s",
+ "antall_arter": 3,
+ "hoert": [
+  {
+   "nr": 1,
+   "norsk": "Grønnfink",
+   "latin": "Chloris chloris",
+   "sikkerhet": 69,
+   "tid": "08:57–09:28",
+   "belegg": "2 økter",
+   "boks": [
+    582,
+    1232,
+    776,
+    1377
+   ],
+   "merke": [
+    664,
+    1382
+   ]
+  }
+ ],
+ "ogsaa": [
+  "Kjernebiter",
+  "Kjøttmeis"
+ ],
+ "bilde": "2026-12-13.png",
+ "doegn": [
+  {"t": "07:36", "arter": []},
+  {"t": "07:59", "arter": []},
+  {"t": "08:57", "arter": [["Grønnfink", "Chloris chloris", 57]]},
+  {"t": "09:28", "arter": [["Grønnfink", "Chloris chloris", 69]]}
+ ]
+}
