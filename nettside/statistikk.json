@@ -5,10 +5,10 @@
  "terskel": 0.5,
  "arter": {
   "Pica pica": {
-   "dager": 71,
+   "dager": 72,
    "beste": 1.0,
    "foerst": "2026-07-27",
-   "sist": "2026-12-13"
+   "sist": "2026-12-14"
   },
   "Chloris chloris": {
    "dager": 47,
@@ -64,11 +64,23 @@
    "foerst": "2026-08-25",
    "sist": "2026-11-10"
   },
+  "Corvus corone": {
+   "dager": 10,
+   "beste": 0.85,
+   "foerst": "2026-11-08",
+   "sist": "2026-12-14"
+  },
   "Dendrocopos major": {
    "dager": 10,
    "beste": 0.82,
    "foerst": "2026-08-07",
    "sist": "2026-12-10"
+  },
+  "Sitta europaea": {
+   "dager": 9,
+   "beste": 1.0,
+   "foerst": "2026-08-28",
+   "sist": "2026-12-14"
   },
   "Fringilla coelebs": {
    "dager": 9,
@@ -76,23 +88,11 @@
    "foerst": "2026-08-26",
    "sist": "2026-12-09"
   },
-  "Corvus corone": {
-   "dager": 9,
-   "beste": 0.85,
-   "foerst": "2026-11-08",
-   "sist": "2026-12-12"
-  },
   "Corvus cornix": {
    "dager": 9,
    "beste": 0.84,
    "foerst": "2026-08-29",
    "sist": "2026-11-28"
-  },
-  "Sitta europaea": {
-   "dager": 8,
-   "beste": 1.0,
-   "foerst": "2026-08-28",
-   "sist": "2026-11-11"
   },
   "Turdus merula": {
    "dager": 8,
