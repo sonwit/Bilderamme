@@ -1,9 +1,9 @@
 {
  "dato": "2026-12-13",
- "tegnet": "16:00",
- "periode": "07:36–15:58",
- "opptak": 14,
- "vaer": "Delvis skyet · -10° · 2 m/s",
+ "tegnet": "07:07",
+ "periode": "07:36–20:57",
+ "opptak": 19,
+ "vaer": "Lettskyet · -10° · 0 m/s",
  "antall_arter": 5,
  "hoert": [
   {
@@ -97,6 +97,11 @@
   {"t": "12:59", "arter": []},
   {"t": "13:58", "arter": [["Gråsisik", "Acanthis flammea", 64]]},
   {"t": "14:57", "arter": []},
-  {"t": "15:58", "arter": []}
+  {"t": "15:58", "arter": []},
+  {"t": "16:57", "arter": []},
+  {"t": "17:57", "arter": []},
+  {"t": "18:57", "arter": []},
+  {"t": "19:57", "arter": []},
+  {"t": "20:57", "arter": []}
  ]
 }
