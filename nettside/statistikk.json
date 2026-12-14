@@ -1,7 +1,7 @@
 {
  "fra": "2026-07-26",
- "til": "2026-12-13",
- "dager_med_opptak": 127,
+ "til": "2026-12-14",
+ "dager_med_opptak": 128,
  "terskel": 0.5,
  "arter": {
   "Pica pica": {
@@ -23,10 +23,10 @@
    "sist": "2026-12-13"
   },
   "Dryobates minor": {
-   "dager": 31,
+   "dager": 32,
    "beste": 0.84,
    "foerst": "2026-08-04",
-   "sist": "2026-12-12"
+   "sist": "2026-12-14"
   },
   "Passer montanus": {
    "dager": 27,
@@ -35,10 +35,10 @@
    "sist": "2026-12-07"
   },
   "Pyrrhula pyrrhula": {
-   "dager": 25,
+   "dager": 26,
    "beste": 0.99,
    "foerst": "2026-09-08",
-   "sist": "2026-12-11"
+   "sist": "2026-12-14"
   },
   "Acanthis flammea": {
    "dager": 25,
