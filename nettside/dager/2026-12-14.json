@@ -1,9 +1,9 @@
 {
  "dato": "2026-12-14",
- "tegnet": "16:00",
- "periode": "07:36–15:58",
- "opptak": 14,
- "vaer": "Snø · -8° · 1 m/s",
+ "tegnet": "07:07",
+ "periode": "07:36–20:57",
+ "opptak": 19,
+ "vaer": "Lett sludd · 0° · 2 m/s",
  "antall_arter": 8,
  "hoert": [
   {
@@ -117,6 +117,11 @@
   {"t": "12:59", "arter": [["Spettmeis", "Sitta europaea", 83]]},
   {"t": "13:58", "arter": []},
   {"t": "14:57", "arter": []},
-  {"t": "15:58", "arter": []}
+  {"t": "15:58", "arter": []},
+  {"t": "16:58", "arter": []},
+  {"t": "17:58", "arter": []},
+  {"t": "18:57", "arter": []},
+  {"t": "19:57", "arter": []},
+  {"t": "20:57", "arter": []}
  ]
 }
