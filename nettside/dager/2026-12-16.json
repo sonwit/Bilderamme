@@ -1,0 +1,42 @@
+{
+ "dato": "2026-12-16",
+ "tegnet": "09:38",
+ "periode": "07:40–09:29",
+ "opptak": 4,
+ "vaer": "Tåke · 1° · 2 m/s",
+ "antall_arter": 6,
+ "hoert": [
+  {
+   "nr": 1,
+   "norsk": "Bydue",
+   "latin": "Columba livia",
+   "sikkerhet": 59,
+   "tid": "07:59",
+   "belegg": "1 ggr",
+   "boks": [
+    639,
+    580,
+    801,
+    709
+   ],
+   "merke": [
+    603,
+    709
+   ]
+  }
+ ],
+ "ogsaa": [
+  "Grankorsnebb",
+  "Gråsisik",
+  "Kråke",
+  "Gray Wagtail",
+  "Fuglekonge"
+ ],
+ "bilde": "2026-12-16.png",
+ "doegn": [
+  {"t": "07:40", "arter": []},
+  {"t": "07:59", "arter": [["Bydue", "Columba livia", 59]]},
+  {"t": "08:58", "arter": []},
+  {"t": "09:29", "arter": []}
+ ]
+}

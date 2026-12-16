@@ -1,7 +1,7 @@
 {
  "fra": "2026-07-26",
- "til": "2026-12-15",
- "dager_med_opptak": 129,
+ "til": "2026-12-16",
+ "dager_med_opptak": 130,
  "terskel": 0.5,
  "arter": {
   "Pica pica": {
@@ -285,6 +285,12 @@
    "beste": 0.6,
    "foerst": "2026-09-27",
    "sist": "2026-09-27"
+  },
+  "Columba livia": {
+   "dager": 1,
+   "beste": 0.59,
+   "foerst": "2026-12-16",
+   "sist": "2026-12-16"
   },
   "Tringa ochropus": {
    "dager": 1,
