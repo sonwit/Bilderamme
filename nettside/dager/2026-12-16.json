@@ -1,13 +1,31 @@
 {
  "dato": "2026-12-16",
- "tegnet": "09:38",
- "periode": "07:40–09:29",
- "opptak": 4,
- "vaer": "Tåke · 1° · 2 m/s",
- "antall_arter": 6,
+ "tegnet": "16:00",
+ "periode": "07:40–15:58",
+ "opptak": 14,
+ "vaer": "Overskyet · 2° · 3 m/s",
+ "antall_arter": 9,
  "hoert": [
   {
    "nr": 1,
+   "norsk": "Pilfink",
+   "latin": "Passer montanus",
+   "sikkerhet": 81,
+   "tid": "10:29",
+   "belegg": "7 ggr",
+   "boks": [
+    636,
+    1217,
+    805,
+    1370
+   ],
+   "merke": [
+    664,
+    1382
+   ]
+  },
+  {
+   "nr": 2,
    "norsk": "Bydue",
    "latin": "Columba livia",
    "sikkerhet": 59,
@@ -23,20 +41,49 @@
     603,
     709
    ]
+  },
+  {
+   "nr": 3,
+   "norsk": "Gråsisik",
+   "latin": "Acanthis flammea",
+   "sikkerhet": 37,
+   "tid": "08:58–13:58",
+   "belegg": "3 økter",
+   "boks": [
+    303,
+    1238,
+    449,
+    1384
+   ],
+   "merke": [
+    314,
+    1386
+   ]
   }
  ],
  "ogsaa": [
+  "Grønnfink",
   "Grankorsnebb",
-  "Gråsisik",
   "Kråke",
   "Gray Wagtail",
-  "Fuglekonge"
+  "Fuglekonge",
+  "Gråspurv"
  ],
  "bilde": "2026-12-16.png",
  "doegn": [
   {"t": "07:40", "arter": []},
   {"t": "07:59", "arter": [["Bydue", "Columba livia", 59]]},
   {"t": "08:58", "arter": []},
-  {"t": "09:29", "arter": []}
+  {"t": "09:29", "arter": []},
+  {"t": "09:59", "arter": []},
+  {"t": "10:29", "arter": [["Pilfink", "Passer montanus", 81]]},
+  {"t": "10:59", "arter": []},
+  {"t": "11:29", "arter": []},
+  {"t": "11:59", "arter": []},
+  {"t": "12:29", "arter": []},
+  {"t": "12:59", "arter": []},
+  {"t": "13:58", "arter": []},
+  {"t": "14:58", "arter": []},
+  {"t": "15:58", "arter": []}
  ]
 }
