@@ -5,10 +5,10 @@
  "terskel": 0.5,
  "arter": {
   "Pica pica": {
-   "dager": 73,
+   "dager": 74,
    "beste": 1.0,
    "foerst": "2026-07-27",
-   "sist": "2026-12-15"
+   "sist": "2026-12-17"
   },
   "Chloris chloris": {
    "dager": 47,
@@ -28,17 +28,17 @@
    "foerst": "2026-08-04",
    "sist": "2026-12-14"
   },
+  "Pyrrhula pyrrhula": {
+   "dager": 28,
+   "beste": 0.99,
+   "foerst": "2026-09-08",
+   "sist": "2026-12-17"
+  },
   "Passer montanus": {
    "dager": 28,
    "beste": 0.94,
    "foerst": "2026-09-25",
    "sist": "2026-12-16"
-  },
-  "Pyrrhula pyrrhula": {
-   "dager": 27,
-   "beste": 0.99,
-   "foerst": "2026-09-08",
-   "sist": "2026-12-15"
   },
   "Acanthis flammea": {
    "dager": 26,
@@ -184,6 +184,12 @@
    "foerst": "2026-09-25",
    "sist": "2026-11-25"
   },
+  "Carduelis carduelis": {
+   "dager": 2,
+   "beste": 0.93,
+   "foerst": "2026-11-23",
+   "sist": "2026-12-17"
+  },
   "Lophophanes cristatus": {
    "dager": 2,
    "beste": 0.85,
@@ -219,12 +225,6 @@
    "beste": 0.96,
    "foerst": "2026-09-28",
    "sist": "2026-09-28"
-  },
-  "Carduelis carduelis": {
-   "dager": 1,
-   "beste": 0.93,
-   "foerst": "2026-11-23",
-   "sist": "2026-11-23"
   },
   "Falco tinnunculus": {
    "dager": 1,

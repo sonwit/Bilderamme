@@ -1,0 +1,89 @@
+{
+ "dato": "2026-12-17",
+ "tegnet": "16:00",
+ "periode": "07:38–15:58",
+ "opptak": 14,
+ "vaer": "Tåke · -2° · 1 m/s",
+ "antall_arter": 9,
+ "hoert": [
+  {
+   "nr": 1,
+   "norsk": "Dompap",
+   "latin": "Pyrrhula pyrrhula",
+   "sikkerhet": 97,
+   "tid": "09:59–11:59",
+   "belegg": "3 økter",
+   "boks": [
+    247,
+    1223,
+    404,
+    1398
+   ],
+   "merke": [
+    314,
+    1386
+   ]
+  },
+  {
+   "nr": 2,
+   "norsk": "Stillits",
+   "latin": "Carduelis carduelis",
+   "sikkerhet": 90,
+   "tid": "10:59",
+   "belegg": "4 ggr",
+   "boks": [
+    806,
+    926,
+    957,
+    1046
+   ],
+   "merke": [
+    864,
+    1052
+   ]
+  },
+  {
+   "nr": 3,
+   "norsk": "Skjære",
+   "latin": "Pica pica",
+   "sikkerhet": 84,
+   "tid": "10:29–12:59",
+   "belegg": "2 økter",
+   "boks": [
+    592,
+    1144,
+    964,
+    1418
+   ],
+   "merke": [
+    675,
+    1386
+   ]
+  }
+ ],
+ "ogsaa": [
+  "Pilfink",
+  "Rapphøne",
+  "Heilo",
+  "Gråsisik",
+  "Løvmeis",
+  "Svarttrost"
+ ],
+ "bilde": "2026-12-17.png",
+ "doegn": [
+  {"t": "07:38", "arter": []},
+  {"t": "07:59", "arter": []},
+  {"t": "08:58", "arter": []},
+  {"t": "09:29", "arter": []},
+  {"t": "09:59", "arter": [["Dompap", "Pyrrhula pyrrhula", 95]]},
+  {"t": "10:29", "arter": [["Dompap", "Pyrrhula pyrrhula", 97], ["Skjære", "Pica pica", 84]]},
+  {"t": "10:59", "arter": [["Stillits", "Carduelis carduelis", 90]]},
+  {"t": "11:29", "arter": []},
+  {"t": "11:59", "arter": []},
+  {"t": "12:29", "arter": []},
+  {"t": "12:59", "arter": []},
+  {"t": "13:58", "arter": []},
+  {"t": "14:57", "arter": []},
+  {"t": "15:58", "arter": []}
+ ]
+}
