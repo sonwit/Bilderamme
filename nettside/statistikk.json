@@ -11,10 +11,10 @@
    "sist": "2026-12-17"
   },
   "Chloris chloris": {
-   "dager": 47,
+   "dager": 48,
    "beste": 0.99,
    "foerst": "2026-07-27",
-   "sist": "2026-12-13"
+   "sist": "2026-12-19"
   },
   "Parus major": {
    "dager": 39,
@@ -41,10 +41,10 @@
    "sist": "2026-12-16"
   },
   "Acanthis flammea": {
-   "dager": 26,
+   "dager": 27,
    "beste": 0.98,
    "foerst": "2026-08-27",
-   "sist": "2026-12-16"
+   "sist": "2026-12-19"
   },
   "Spinus spinus": {
    "dager": 20,
@@ -58,17 +58,17 @@
    "foerst": "2026-08-26",
    "sist": "2026-12-09"
   },
+  "Sitta europaea": {
+   "dager": 11,
+   "beste": 1.0,
+   "foerst": "2026-08-28",
+   "sist": "2026-12-19"
+  },
   "Turdus pilaris": {
    "dager": 11,
    "beste": 1.0,
    "foerst": "2026-08-25",
    "sist": "2026-11-10"
-  },
-  "Sitta europaea": {
-   "dager": 10,
-   "beste": 1.0,
-   "foerst": "2026-08-28",
-   "sist": "2026-12-18"
   },
   "Corvus corone": {
    "dager": 10,
@@ -160,17 +160,17 @@
    "foerst": "2026-10-04",
    "sist": "2026-12-06"
   },
+  "Loxia leucoptera": {
+   "dager": 4,
+   "beste": 0.73,
+   "foerst": "2026-09-11",
+   "sist": "2026-12-19"
+  },
   "Columba palumbus": {
    "dager": 4,
    "beste": 0.59,
    "foerst": "2026-08-04",
    "sist": "2026-12-10"
-  },
-  "Loxia leucoptera": {
-   "dager": 3,
-   "beste": 0.73,
-   "foerst": "2026-09-11",
-   "sist": "2026-11-15"
   },
   "Phoenicurus phoenicurus": {
    "dager": 3,
