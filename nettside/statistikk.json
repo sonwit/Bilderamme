@@ -34,17 +34,17 @@
    "foerst": "2026-09-08",
    "sist": "2026-12-18"
   },
+  "Acanthis flammea": {
+   "dager": 28,
+   "beste": 0.98,
+   "foerst": "2026-08-27",
+   "sist": "2026-12-20"
+  },
   "Passer montanus": {
    "dager": 28,
    "beste": 0.94,
    "foerst": "2026-09-25",
    "sist": "2026-12-16"
-  },
-  "Acanthis flammea": {
-   "dager": 27,
-   "beste": 0.98,
-   "foerst": "2026-08-27",
-   "sist": "2026-12-19"
   },
   "Spinus spinus": {
    "dager": 20,
