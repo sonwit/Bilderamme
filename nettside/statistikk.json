@@ -5,22 +5,22 @@
  "terskel": 0.5,
  "arter": {
   "Pica pica": {
-   "dager": 74,
+   "dager": 75,
    "beste": 1.0,
    "foerst": "2026-07-27",
-   "sist": "2026-12-17"
+   "sist": "2026-12-21"
   },
   "Chloris chloris": {
-   "dager": 48,
+   "dager": 49,
    "beste": 0.99,
    "foerst": "2026-07-27",
-   "sist": "2026-12-19"
+   "sist": "2026-12-21"
   },
   "Parus major": {
-   "dager": 39,
+   "dager": 40,
    "beste": 0.99,
    "foerst": "2026-08-03",
-   "sist": "2026-12-13"
+   "sist": "2026-12-21"
   },
   "Dryobates minor": {
    "dager": 32,
@@ -29,16 +29,16 @@
    "sist": "2026-12-14"
   },
   "Pyrrhula pyrrhula": {
-   "dager": 29,
+   "dager": 30,
    "beste": 0.99,
    "foerst": "2026-09-08",
-   "sist": "2026-12-18"
+   "sist": "2026-12-21"
   },
   "Acanthis flammea": {
-   "dager": 28,
+   "dager": 29,
    "beste": 0.98,
    "foerst": "2026-08-27",
-   "sist": "2026-12-20"
+   "sist": "2026-12-21"
   },
   "Passer montanus": {
    "dager": 28,
@@ -214,6 +214,12 @@
    "foerst": "2026-09-28",
    "sist": "2026-11-09"
   },
+  "Coccothraustes coccothraustes": {
+   "dager": 2,
+   "beste": 0.5,
+   "foerst": "2026-11-15",
+   "sist": "2026-12-21"
+  },
   "Erithacus rubecula": {
    "dager": 1,
    "beste": 1.0,
@@ -261,6 +267,12 @@
    "beste": 0.71,
    "foerst": "2026-12-06",
    "sist": "2026-12-06"
+  },
+  "Anas crecca": {
+   "dager": 1,
+   "beste": 0.71,
+   "foerst": "2026-12-21",
+   "sist": "2026-12-21"
   },
   "Cygnus cygnus": {
    "dager": 1,
@@ -339,12 +351,6 @@
    "beste": 0.51,
    "foerst": "2026-11-25",
    "sist": "2026-11-25"
-  },
-  "Coccothraustes coccothraustes": {
-   "dager": 1,
-   "beste": 0.5,
-   "foerst": "2026-11-15",
-   "sist": "2026-11-15"
   },
   "Emberiza citrinella": {
    "dager": 1,
