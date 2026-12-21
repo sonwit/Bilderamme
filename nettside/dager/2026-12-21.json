@@ -1,0 +1,40 @@
+{
+ "dato": "2026-12-21",
+ "tegnet": "09:37",
+ "periode": "07:40–09:29",
+ "opptak": 4,
+ "vaer": "Tåke · 1° · 0 m/s",
+ "antall_arter": 4,
+ "hoert": [
+  {
+   "nr": 1,
+   "norsk": "Flaggspett",
+   "latin": "Dendrocopos major",
+   "sikkerhet": 60,
+   "tid": "07:40",
+   "belegg": "1 ggr",
+   "boks": [
+    679,
+    1228,
+    789,
+    1483
+   ],
+   "merke": [
+    664,
+    1382
+   ]
+  }
+ ],
+ "ogsaa": [
+  "Sivhøne",
+  "Gråsisik",
+  "Kjernebiter"
+ ],
+ "bilde": "2026-12-21.png",
+ "doegn": [
+  {"t": "07:40", "arter": [["Flaggspett", "Dendrocopos major", 60]]},
+  {"t": "07:59", "arter": []},
+  {"t": "08:58", "arter": []},
+  {"t": "09:29", "arter": []}
+ ]
+}
