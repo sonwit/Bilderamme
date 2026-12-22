@@ -40,3 +40,5 @@ og `-spill` prøver avspillingen (bare i Debug-bygg).
   appen i bakgrunnen. Derfor har den bakgrunnsmodusen `audio`.
 - **iOS bestemmer når widgeten henter nytt.** Den ber om hver halvtime. Å
   åpne appen henter med en gang.
+- **Ikonet** er dompapen fra `plates/fugler/pyrrhula-pyrrhula.png`, beskåret
+  og lagt på lys grønn bunn.
