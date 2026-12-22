@@ -6,20 +6,42 @@ struct FuglerApp: App {
     var body: some Scene {
         WindowGroup {
             #if DEBUG
-            if CommandLine.arguments.contains("-widgeter") { Widgetprove() } else { Hovedside() }
+            if CommandLine.arguments.contains("-widgeter") { Widgetprove() } else { Rot() }
             #else
-            Hovedside()
+            Rot()
             #endif
         }
     }
 }
 
-struct Hovedside: View {
+struct Rot: View {
     @Environment(\.scenePhase) private var fase
+    @State private var fane = CommandLine.arguments.contains("-fugler") ? 1 : 0
+    @State private var visOppsett = Oppsett.adresse == nil
+    /// Økes når fanene skal hente på nytt: appen åpnes, eller serveren er endret.
+    @State private var runde = 0
+
+    var body: some View {
+        TabView(selection: $fane) {
+            Tab("Veggen", systemImage: "photo.artframe", value: 0) {
+                Veggside(runde: runde, visOppsett: $visOppsett)
+            }
+            Tab("Fugler", systemImage: "bird", value: 1) {
+                Fugleside(runde: runde, visOppsett: $visOppsett)
+            }
+        }
+        .tint(.green)
+        .sheet(isPresented: $visOppsett) { runde += 1 } content: { Oppsettside() }
+        .onChange(of: fase, initial: true) { if fase == .active, !visOppsett { runde += 1 } }
+    }
+}
+
+struct Fugleside: View {
+    let runde: Int
+    @Binding var visOppsett: Bool
     @ObservedObject private var spiller = Spiller.felles
     @State private var dag = Server.lagret()
     @State private var feil: String?
-    @State private var visOppsett = Oppsett.adresse == nil
 
     var body: some View {
         NavigationStack {
@@ -48,17 +70,16 @@ struct Hovedside: View {
             .navigationTitle(dag.map { "Fugler \(Dato.kort($0.dato))" } ?? "Fugler")
             .toolbar { Button("Server", systemImage: "gearshape") { visOppsett = true } }
             .refreshable { await hent() }
-            .sheet(isPresented: $visOppsett) { Task { await hent() } } content: { Oppsettside() }
         }
-        .tint(.green)
-        .onChange(of: fase, initial: true) { if fase == .active, !visOppsett { Task { await hent() } } }
+        .task(id: runde) { if runde > 0 { await hent() } }
     }
 
     private func hent() async {
         do {
             dag = try await Server.oppdater()
             feil = nil
-        } catch is CancellationError {
+        } catch where Task.isCancelled {
+            return
         } catch {
             feil = error.localizedDescription
         }

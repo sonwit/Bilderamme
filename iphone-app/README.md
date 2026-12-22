@@ -3,14 +3,17 @@
 En iPhone-app med en widget i tre størrelser. Den viser fuglene som er hørt
 i dag, med bilde, klokkeslett og når de ble hørt sist før det. Spill av-knappen
 spiller opptaket fuglen ble hørt i, rett fra widgeten. Liten widget viser den
-siste fuglen, middels to og stor fem. Appen viser alle.
+siste fuglen, middels to og stor fem.
+
+Appen har to faner: **Veggen** viser bildet på rammen, og **Fugler** viser alle
+fuglene med lyd. Trykk på bildet for full skjerm med zoom og deling.
 
 Før morgenens første fugl vises gårsdagen, med «i går» i overskriften.
 
 ## Hvor dataene kommer fra
 
 Alt leses fra webappen på serveren (`tools/frame_server.py`): `/api/fugler`,
-`/plansje/<art>.png` og `/lyd/<opptak>.wav`. Bare treff med minst 50 %
+`/plansje/<art>.png`, `/lyd/<opptak>.wav`, `/api/images` og `/arkiv/<bilde>.png`. Bare treff med minst 50 %
 sikkerhet er med, samme grense som dagsoversikten. Serveren sletter lyden
 etter 21 dager, og arter uten tegning får et fuglemerke.
 
@@ -42,3 +45,6 @@ og `-spill` prøver avspillingen (bare i Debug-bygg).
   åpne appen henter med en gang.
 - **Ikonet** er dompapen fra `plates/fugler/pyrrhula-pyrrhula.png`, beskåret
   og lagt på lys grønn bunn.
+- **Veggen viser det nyeste bildet i arkivet.** Serveren sier ikke fra hvilket
+  bilde som henger der. Sendes et gammelt bilde på nytt fra galleriet, viser
+  appen fortsatt det nyeste.
