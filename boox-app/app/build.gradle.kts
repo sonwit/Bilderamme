@@ -16,6 +16,12 @@ android {
         versionName = "0.3"
     }
 
+    buildTypes {
+        // Compose er merkbart tregere i debug. Samme nøkkel, så den kan
+        // installeres over versjonen som ligger der.
+        release { signingConfig = signingConfigs.getByName("debug") }
+    }
+
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17

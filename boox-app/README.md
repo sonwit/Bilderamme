@@ -34,14 +34,16 @@ telefonen eller brettet på USB:
 ```bash
 export JAVA_HOME=/opt/homebrew/opt/openjdk@17/libexec/openjdk.jdk/Contents/Home
 export ANDROID_HOME=/opt/homebrew/share/android-commandlinetools
-./gradlew assembleDebug
-$ANDROID_HOME/platform-tools/adb install -r app/build/outputs/apk/debug/app-debug.apk
+./gradlew assembleRelease
+$ANDROID_HOME/platform-tools/adb install -r app/build/outputs/apk/release/app-release.apk
 ```
 
 Åpne appen én gang etterpå. På Boox planlegges den faste jobben da.
 
 ## Verdt å vite
 
+- **Nøkkelen** er debug-nøkkelen på maskinen som bygger. Bygges appen på en
+  annen maskin, må den gamle avinstalleres først.
 - **targetSdk 36 med vilje.** Fra 37 krever Android 17 en egen tillatelse for
   å nå serveren på hjemmenettet.
 - **App Freeze:** Boox slår av nyinstallerte apper. «Dagens fugl» må unntas
