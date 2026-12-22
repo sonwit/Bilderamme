@@ -9,7 +9,12 @@ settes på pause når du bytter fane eller forlater appen.
 Den virker på Android 12 og nyere. Trykk på tannhjulet for å legge inn
 adressen til webappen (`tools/frame_server.py`) og `FRAME_TOKEN`. Telefonen må
 nå serveren: hjemme på WiFi, ellers gjennom VPN. Tokenet gir også lov til å
-lage nye bilder og sende dem til rammen, så del det bare med dem du stoler på.
+lage nye bilder og sende dem til rammen, så ikke gi det videre.
+
+**Dele appen:** sett `FRAME_LESETOKEN` på serveren, og kopier
+`lokal.example.properties` til `lokal.properties` med adressen og lesetokenet.
+Da er begge deler med i APK-en, og den andre trenger ikke legge inn noe.
+Lesetokenet kan leses ut av APK-en, men kan bare se fugler, lyd og bildearkivet.
 
 ## På et Boox-brett
 

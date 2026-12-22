@@ -52,6 +52,7 @@ fyll inn. Både systemd-tjenestene og cron-linjen leser den.
 | `GEMINI_API_KEY` | Kreves. Samme nøkkel for bildene, retusjen og kameraanalysen. |
 | `FRAME_HOST` | Rammens adresse. Bruk navnet `fugleramme.local`, ikke IP: brettet får adresse fra DHCP. |
 | `FRAME_SERVER_PORT`, `FRAME_TOKEN` | Webappens port (8090) og valgfri delt hemmelighet. |
+| `FRAME_LESETOKEN` | Valgfritt token for appen hos venner. Kan bare lese fugler, bilder og lyd. |
 | `INGEST_PORT`, `INGEST_TOKEN` | Mottaket fra utedelen (8091) og valgfri token, samme som i utedelens `config.h`. |
 | `FUGLERAMME_LAT`, `FUGLERAMME_LON` | Hvor hagen er. To desimaler holder. Styrer været, BirdNETs artsfilter og soloppgangen. |
 | `FUGLERAMME_STED` | Stedsnavnet på fuglesiden. |

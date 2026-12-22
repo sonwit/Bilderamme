@@ -58,6 +58,11 @@ FRAME_HOST = os.environ.get("FRAME_HOST", DEFAULT_HOST)
 FRAME_PATH = os.environ.get("FRAME_PATH", os.path.join(gen.OUTPUT_DIR, "frame.bin"))
 PORT = int(os.environ.get("FRAME_SERVER_PORT", "8090"))
 TOKEN = os.environ.get("FRAME_TOKEN")
+# Til appen hos venner. FRAME_TOKEN gir ogsaa lov til aa lage bilder, som
+# koster penger, og aa sende dem til rammen. Dette aapner bare det appen
+# leser, og bare som header: ingen cookie, ingen ?token=.
+LESETOKEN = os.environ.get("FRAME_LESETOKEN")
+LESBART = re.compile(r"/api/(fugler|images)|/(arkiv|plansje|lyd)/[^/]+")
 
 # Nettleseren faar tokenet som cookie ved foerste besoek med ?token=. Med token
 # i URL-en ga menylenkene 401, og tokenet havnet i journalen ved hvert kall.
@@ -270,7 +275,14 @@ class Handler(BaseHTTPRequestHandler):
             return True
         return (_samme_token(query.get("token", [None])[0])
                 or _samme_token(self.headers.get("X-Token"))
-                or _samme_token(self._cookie_token()))
+                or _samme_token(self._cookie_token())
+                or self._kan_lese())
+
+    def _kan_lese(self):
+        kandidat = self.headers.get("X-Token")
+        return bool(self.command == "GET" and LESETOKEN and kandidat
+                    and LESBART.fullmatch(urlparse(self.path).path)
+                    and hmac.compare_digest(kandidat.encode(), LESETOKEN.encode()))
 
     def _logg_inn(self, side, raa_query):
         """Gyldig ?token= paa en side: sett cookie og send videre uten token."""

@@ -1,6 +1,13 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.plugin.compose")
+}
+
+// Adresse og token kan bakes inn i en APK du deler. Filen er ignorert av git.
+val lokal = Properties().apply {
+    rootProject.file("lokal.properties").takeIf { it.exists() }?.reader()?.use { load(it) }
 }
 
 android {
@@ -12,8 +19,10 @@ android {
         minSdk = 31 // Boox Go Color 7 har Android 12
         // Med 37 krever Android 17 en egen tillatelse for å nå serveren på hjemmenettet.
         targetSdk = 36
-        versionCode = 3
-        versionName = "0.3"
+        versionCode = 4
+        versionName = "0.4"
+        buildConfigField("String", "ADRESSE", "\"${lokal.getProperty("adresse", "")}\"")
+        buildConfigField("String", "TOKEN", "\"${lokal.getProperty("token", "")}\"")
     }
 
     buildTypes {
@@ -27,7 +36,10 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
 
-    buildFeatures { compose = true }
+    buildFeatures {
+        compose = true
+        buildConfig = true
+    }
 }
 
 dependencies {

@@ -7,11 +7,11 @@ import java.io.IOException
 import java.net.HttpURLConnection
 import java.net.URL
 
-/** Webappen på hjemmeserveren (tools/frame_server.py). Adresse og token legges inn i appen. */
+/** Webappen på hjemmeserveren (tools/frame_server.py). Adresse og token er bakt inn (lokal.properties) eller lagt inn i appen. */
 class Server(private val ctx: Context) {
     private val lager = ctx.getSharedPreferences("server", Context.MODE_PRIVATE)
-    val adresse get() = lager.getString("adresse", "")!!
-    val token get() = lager.getString("token", "")!!
+    val adresse get() = lager.getString("adresse", BuildConfig.ADRESSE)!!
+    val token get() = lager.getString("token", BuildConfig.TOKEN)!!
 
     fun lagre(adresse: String, token: String) {
         val ren = adresse.trim().trimEnd('/')
