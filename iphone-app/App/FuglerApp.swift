@@ -41,11 +41,11 @@ struct Rot: View {
         }
         .tint(.green)
         .sheet(isPresented: $visOppsett) { runde += 1 } content: { Oppsettside() }
-        .onChange(of: fase, initial: true) { 
+        .onChange(of: fase, initial: true) { forrige, _ in
             if fase == .active, !visOppsett { runde += 1 }
             // Bare når appen forlates. Startet fra widgeten er den i bakgrunnen
             // hele tiden, og da skal lyden få spille ferdig.
-            if fase == .background { Spiller.felles.pause() }
+            if fase == .background, forrige != .background { Spiller.felles.pause() }
         }
         .onChange(of: fane) { Spiller.felles.pause() }
     }

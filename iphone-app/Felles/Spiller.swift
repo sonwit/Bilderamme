@@ -27,6 +27,8 @@ final class Spiller: NSObject, ObservableObject, AVAudioPlayerDelegate {
     private var avspiller: AVAudioPlayer?
     /// Opptaket avspilleren har lastet, også når den står på pause.
     private var lastet: String?
+    /// Det siste som ble bedt om. Nedlastingen tar tid, og brukeren kan ha gått videre imens.
+    private var onsket: String?
 
     override private init() {
         super.init()
@@ -51,12 +53,14 @@ final class Spiller: NSObject, ObservableObject, AVAudioPlayerDelegate {
     func veksle(_ ny: String) async throws {
         if fil == ny { return pause() }
         pause()
+        onsket = ny
         let a: AVAudioPlayer
         if lastet == ny, let avspiller {
             a = avspiller
         } else {
             a = try AVAudioPlayer(data: await Self.lyd(ny))
             a.delegate = self
+            guard onsket == ny else { return }
         }
         let okt = AVAudioSession.sharedInstance()
         try okt.setCategory(.playback)
@@ -72,6 +76,7 @@ final class Spiller: NSObject, ObservableObject, AVAudioPlayerDelegate {
 
     /// Neste trykk på samme opptak fortsetter der det slapp.
     func pause() {
+        onsket = nil
         guard fil != nil else { return }
         avspiller?.pause()
         fil = nil
