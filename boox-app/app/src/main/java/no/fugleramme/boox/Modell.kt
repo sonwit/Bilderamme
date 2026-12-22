@@ -112,7 +112,8 @@ class Modell(app: Application) : AndroidViewModel(app) {
                 Fugl.oppdater(app) + "\n" + Kort.oppdater(app, nyTrekning = true).orEmpty()
             } catch (e: Exception) {
                 Log.w(Fugl.TAG, "Henting feilet", e)
-                "Bakgrunnen ble ikke hentet: ${melding(e)}"
+                // Bakgrunnen hentes fra internett, ikke fra serveren.
+                "Fikk ikke hentet ny bakgrunn. Er brettet på nett?"
             }
         }
     }
