@@ -1,4 +1,3 @@
-import QuickLook
 import SwiftUI
 
 /// Bildet på rammen: det nyeste i arkivet på serveren.
@@ -40,7 +39,7 @@ struct Veggside: View {
     @State private var vegg = Veggbilde.lagret()
     @State private var feil: String?
     @State private var henter = false
-    @State private var fullskjerm: URL?
+    @State private var fullskjerm = prove("-fullskjerm")
 
     var body: some View {
         NavigationStack {
@@ -48,7 +47,7 @@ struct Veggside: View {
                 VStack(alignment: .leading, spacing: 12) {
                     if let feil { Text(feil).foregroundStyle(.red) }
                     if let vegg, let bilde = UIImage(contentsOfFile: vegg.fil.path) {
-                        Button { fullskjerm = vegg.fil } label: {
+                        Button { fullskjerm = true } label: {
                             Image(uiImage: bilde).resizable().scaledToFit()
                                 .clipShape(.rect(cornerRadius: 12))
                                 .shadow(color: .black.opacity(0.15), radius: 8, y: 3)
@@ -71,7 +70,9 @@ struct Veggside: View {
             .navigationTitle("Veggen")
             .toolbar { Button("Server", systemImage: "gearshape") { visOppsett = true } }
             .refreshable { await hent() }
-            .quickLookPreview($fullskjerm)
+            .fullScreenCover(isPresented: $fullskjerm) {
+                if let vegg { Fullskjerm(fil: vegg.fil, tittel: vegg.subject) }
+            }
         }
         .task(id: runde) { if runde > 0 { await hent() } }
     }

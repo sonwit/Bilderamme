@@ -6,7 +6,8 @@ spiller opptaket fuglen ble hørt i, rett fra widgeten. Liten widget viser den
 siste fuglen, middels to og stor fem.
 
 Appen har to faner: **Veggen** viser bildet på rammen, og **Fugler** viser alle
-fuglene med lyd. Trykk på bildet for full skjerm med zoom og deling.
+fuglene med lyd. Trykk på bildet for full skjerm med zoom og deling, og på en
+fugl for større bilde, når på døgnet den høres og opptakene av den.
 
 Før morgenens første fugl vises gårsdagen, med «i går» i overskriften.
 
@@ -35,12 +36,14 @@ hører til ett Apple-team. Bygger du med et annet, må de byttes i
 `project.yml` og `Felles/Oppsett.swift`.
 
 I simulatoren viser startargumentet `-widgeter` alle tre størrelsene i appen,
-og `-spill` prøver avspillingen (bare i Debug-bygg).
+og `-spill` prøver avspillingen. `-fugler`, `-detalj` og `-fullskjerm` åpner
+de andre sidene (alle bare i Debug-bygg).
 
 ## Verdt å vite
 
 - **Lyden spilles av appen, ikke widgeten.** `AudioPlaybackIntent` vekker
-  appen i bakgrunnen. Derfor har den bakgrunnsmodusen `audio`.
+  appen i bakgrunnen. Derfor har den bakgrunnsmodusen `audio`. Startes lyden i
+  appen, settes den på pause når du bytter fane eller forlater appen.
 - **iOS bestemmer når widgeten henter nytt.** Den ber om hver halvtime. Å
   åpne appen henter med en gang.
 - **Ikonet** er dompapen fra `plates/fugler/pyrrhula-pyrrhula.png`, beskåret

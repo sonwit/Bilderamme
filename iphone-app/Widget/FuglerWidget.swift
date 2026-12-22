@@ -25,7 +25,7 @@ struct Kilde: TimelineProvider {
                 catch Serverfeil.ikkeSattOpp { feil = "Åpne appen og legg inn serveren" }
                 catch { feil = "Får ikke kontakt med serveren" }
             }
-            // Ved midnatt blir «i dag» til «i går», og når lyden er ferdig, blir stopp til spill.
+            // Ved midnatt blir «i dag» til «i går», og når lyden er ferdig, blir pause til spill.
             let midnatt = Calendar.current.startOfDay(for: naa.addingTimeInterval(86400))
             let tider = [naa, midnatt, Spiller.spillesNaa(naa)?.slutt].compactMap { $0 }.sorted()
             completion(Timeline(

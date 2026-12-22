@@ -14,9 +14,18 @@ struct FuglerApp: App {
     }
 }
 
+/// Startargumenter til skjermbilder i simulatoren. Alltid av i ferdige bygg.
+func prove(_ argument: String) -> Bool {
+    #if DEBUG
+    CommandLine.arguments.contains(argument)
+    #else
+    false
+    #endif
+}
+
 struct Rot: View {
     @Environment(\.scenePhase) private var fase
-    @State private var fane = CommandLine.arguments.contains("-fugler") ? 1 : 0
+    @State private var fane = prove("-fugler") ? 1 : 0
     @State private var visOppsett = Oppsett.adresse == nil
     /// Økes når fanene skal hente på nytt: appen åpnes, eller serveren er endret.
     @State private var runde = 0
@@ -32,7 +41,13 @@ struct Rot: View {
         }
         .tint(.green)
         .sheet(isPresented: $visOppsett) { runde += 1 } content: { Oppsettside() }
-        .onChange(of: fase, initial: true) { if fase == .active, !visOppsett { runde += 1 } }
+        .onChange(of: fase, initial: true) { 
+            if fase == .active, !visOppsett { runde += 1 }
+            // Bare når appen forlates. Startet fra widgeten er den i bakgrunnen
+            // hele tiden, og da skal lyden få spille ferdig.
+            if fase == .background { Spiller.felles.pause() }
+        }
+        .onChange(of: fane) { Spiller.felles.pause() }
     }
 }
 
@@ -42,13 +57,14 @@ struct Fugleside: View {
     @ObservedObject private var spiller = Spiller.felles
     @State private var dag = Server.lagret()
     @State private var feil: String?
+    @State private var sti = prove("-detalj") ? Array((Server.lagret()?.fugler ?? []).prefix(1)) : []
 
     var body: some View {
-        NavigationStack {
+        NavigationStack(path: $sti) {
             List {
                 if let feil { Text(feil).foregroundStyle(.red) }
                 ForEach(dag?.fugler ?? []) { f in
-                    HStack(spacing: 14) {
+                    NavigationLink(value: f) { HStack(spacing: 14) {
                         Fuglebilde(fugl: f, side: 84)
                         VStack(alignment: .leading, spacing: 3) {
                             Text(f.norsk).font(.headline)
@@ -59,7 +75,7 @@ struct Fugleside: View {
                         }
                         Spacer(minLength: 0)
                         Spillknapp(fugl: f, spiller: f.lydfil != nil && spiller.fil == f.lydfil, side: 44)
-                    }
+                    } }
                 }
             }
             .overlay {
@@ -67,6 +83,7 @@ struct Fugleside: View {
                     ContentUnavailableView("Ingen fugler ennå", systemImage: "bird")
                 }
             }
+            .navigationDestination(for: Fugl.self) { Detaljside(fugl: $0) }
             .navigationTitle(dag.map { "Fugler \(Dato.kort($0.dato))" } ?? "Fugler")
             .toolbar { Button("Server", systemImage: "gearshape") { visOppsett = true } }
             .refreshable { await hent() }
@@ -139,7 +156,7 @@ struct Widgetprove: View {
             if let a = miljo["FUGL_ADRESSE"] { Oppsett.settAdresse(a) }
             if let t = miljo["FUGL_TOKEN"] { Oppsett.token = t }
             do { dag = try await Server.oppdater() } catch { NSLog("PROVE feil: %@", "\(error)") }
-            guard CommandLine.arguments.contains("-spill"), let fil = dag?.fugler.first?.lydfil else { return }
+            guard prove("-spill"), let fil = dag?.fugler.first?.lydfil else { return }
             do {
                 _ = try await SpillFugl(fil: fil).perform()
                 dag = Server.lagret()

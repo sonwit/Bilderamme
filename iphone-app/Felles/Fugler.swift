@@ -10,8 +10,23 @@ struct Fugl: Codable, Identifiable, Hashable {
     let forrige: String?
     /// Opptaket der den er sikrest, så lenge serveren har lyden (21 dager).
     let lydfil: String?
+    /// Alle dagene den er hørt, og første dag.
+    let antallDager: Int
+    let forste: String
+    /// Hvor mange opptak den er hørt i, time for time gjennom døgnet.
+    let timer: [Int]
+    /// De siste opptakene, nyeste først.
+    let siste: [Hort]
     var id: String { latin }
     var slug: String { latin.lowercased().replacingOccurrences(of: " ", with: "-") }
+}
+
+struct Hort: Codable, Hashable, Identifiable {
+    let dato: String
+    let tid: String
+    let sikkerhet: Double
+    let lydfil: String?
+    var id: String { dato + tid + (lydfil ?? "") }
 }
 
 struct Fugledag: Codable {
@@ -61,12 +76,22 @@ struct Logg: Decodable {
         let fugler = treff.compactMap { latin, alle -> Fugl? in
             let idag = alle.filter { $0.opptak.d == dato }
             guard !idag.isEmpty else { return nil }
+            let dager = Set(alle.map(\.opptak.d))
+            var timer = Array(repeating: 0, count: 24)
+            for a in alle { if let t = Int(a.opptak.t.prefix(2)), t < 24 { timer[t] += 1 } }
             return Fugl(
                 latin: latin,
                 norsk: arter[latin]?.norsk ?? latin,
                 tider: Set(idag.map(\.opptak.t)).sorted(),
                 forrige: alle.map(\.opptak.d).filter { $0 < dato }.max(),
-                lydfil: idag.filter(\.opptak.lyd).max { $0.sikkerhet < $1.sikkerhet }?.opptak.f
+                lydfil: idag.filter(\.opptak.lyd).max { $0.sikkerhet < $1.sikkerhet }?.opptak.f,
+                antallDager: dager.count,
+                forste: dager.min() ?? dato,
+                timer: timer,
+                siste: alle.sorted { ($0.opptak.d, $0.opptak.t) > ($1.opptak.d, $1.opptak.t) }.prefix(20).map {
+                    Hort(dato: $0.opptak.d, tid: $0.opptak.t, sikkerhet: $0.sikkerhet,
+                         lydfil: $0.opptak.lyd ? $0.opptak.f : nil)
+                }
             )
         }
         // Den som ble hørt sist, står øverst.
@@ -96,6 +121,9 @@ enum Dato {
         default: return formaterer("d. MMM").string(from: d)
         }
     }
+
+    /// «27. juli 2026»
+    static func lang(_ iso: String) -> String { fra(iso).map(formaterer("d. MMMM yyyy").string(from:)) ?? iso }
 
     static func klokke(_ d: Date) -> String { formaterer("HH:mm").string(from: d) }
 }

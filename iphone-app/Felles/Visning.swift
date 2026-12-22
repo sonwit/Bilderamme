@@ -27,16 +27,27 @@ struct Spillknapp: View {
 
     var body: some View {
         if let fil = fugl.lydfil {
-            Button(intent: SpillFugl(fil: fil)) {
-                Image(systemName: spiller ? "stop.fill" : "play.fill")
-                    .font(.system(size: side * 0.4))
-                    .frame(width: side, height: side)
-                    .background(.tint.opacity(0.18), in: .circle)
-            }
-            .buttonStyle(.plain)
-            .foregroundStyle(.tint)
-            .accessibilityLabel(spiller ? "Stopp \(fugl.norsk)" : "Spill av \(fugl.norsk)")
+            Lydknapp(fil: fil, navn: fugl.norsk, spiller: spiller, side: side)
         }
+    }
+}
+
+struct Lydknapp: View {
+    let fil: String
+    let navn: String
+    let spiller: Bool
+    var side: CGFloat = 36
+
+    var body: some View {
+        Button(intent: SpillFugl(fil: fil)) {
+            Image(systemName: spiller ? "pause.fill" : "play.fill")
+                .font(.system(size: side * 0.4))
+                .frame(width: side, height: side)
+                .background(.tint.opacity(0.18), in: .circle)
+        }
+        .buttonStyle(.plain)
+        .foregroundStyle(.tint)
+        .accessibilityLabel(spiller ? "Pause \(navn)" : "Spill av \(navn)")
     }
 }
 
