@@ -157,6 +157,7 @@ miljøet (`tools/oppsett.py`), så ingenting personlig trenger å stå i koden.
 | `plates/` | Plansjebiblioteket. [README](plates/README.md) |
 | `kamera-app/` | Fuglekameraet som Android-app. [README](kamera-app/README.md) |
 | `boox-app/` | Fuglene som bakgrunn, hvilebilde og avslått-bilde på et Boox-lesebrett. [README](boox-app/README.md) |
+| `iphone-app/` | Dagens fugler med bilde og lyd i en widget på iPhone. [README](iphone-app/README.md) |
 | `kamera/` | Fuglekameraet på Raspberry Pi, parkert. [README](kamera/README.md) |
 | `pi/` | Utedel v1 på Raspberry Pi, pensjonert. [README](pi/README.md) |
 | `design/` | Artboards for de tre layoutretningene. [README](design/README.md) |

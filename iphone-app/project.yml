@@ -1,0 +1,64 @@
+name: Fugler
+options:
+  bundleIdPrefix: no.fugleramme
+  deploymentTarget:
+    iOS: "26.0"
+configFiles:
+  Debug: Lokal.xcconfig
+  Release: Lokal.xcconfig
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    TARGETED_DEVICE_FAMILY: "1"
+targets:
+  Fugler:
+    type: application
+    platform: iOS
+    sources: [App, Felles]
+    dependencies:
+      - target: FuglerWidget
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: no.fugleramme.fugler
+    info:
+      path: bygg/App-Info.plist
+      properties:
+        CFBundleDisplayName: Fugler
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleDevelopmentRegion: nb
+        UILaunchScreen: {}
+        # Lyden skal fortsette når den startes fra widgeten med appen lukket.
+        UIBackgroundModes: [audio]
+        NSLocalNetworkUsageDescription: Henter fuglene og lydopptakene fra hjemmeserveren din.
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+    entitlements:
+      path: bygg/App.entitlements
+      properties:
+        com.apple.security.application-groups: [group.no.fugleramme.fugler]
+  FuglerWidget:
+    type: app-extension
+    platform: iOS
+    sources: [Widget, Felles]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: no.fugleramme.fugler.widget
+    info:
+      path: bygg/Widget-Info.plist
+      properties:
+        CFBundleDisplayName: Fugler
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleDevelopmentRegion: nb
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: bygg/Widget.entitlements
+      properties:
+        com.apple.security.application-groups: [group.no.fugleramme.fugler]

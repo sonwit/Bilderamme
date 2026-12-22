@@ -1,0 +1,42 @@
+# iphone-app/: dagens fugler på hjem-skjermen
+
+En iPhone-app med en widget i tre størrelser. Den viser fuglene som er hørt
+i dag, med bilde, klokkeslett og når de ble hørt sist før det. Spill av-knappen
+spiller opptaket fuglen ble hørt i, rett fra widgeten. Liten widget viser den
+siste fuglen, middels to og stor fem. Appen viser alle.
+
+Før morgenens første fugl vises gårsdagen, med «i går» i overskriften.
+
+## Hvor dataene kommer fra
+
+Alt leses fra webappen på serveren (`tools/frame_server.py`): `/api/fugler`,
+`/plansje/<art>.png` og `/lyd/<opptak>.wav`. Bare treff med minst 50 %
+sikkerhet er med, samme grense som dagsoversikten. Serveren sletter lyden
+etter 21 dager, og arter uten tegning får et fuglemerke.
+
+Adressen og `FRAME_TOKEN` legges inn i appen. Tokenet ligger i nøkkelringen
+på telefonen. Telefonen må nå serveren: hjemme på WiFi, ellers gjennom VPN.
+
+## Kjøre
+
+Krever Xcode og `brew install xcodegen`. Fra denne mappen:
+
+```bash
+cp Lokal.example.xcconfig Lokal.xcconfig   # legg inn ditt eget team
+xcodegen generate
+open Fugler.xcodeproj
+```
+
+Bygg-ID-ene `no.fugleramme.fugler` og gruppen `group.no.fugleramme.fugler`
+hører til ett Apple-team. Bygger du med et annet, må de byttes i
+`project.yml` og `Felles/Oppsett.swift`.
+
+I simulatoren viser startargumentet `-widgeter` alle tre størrelsene i appen,
+og `-spill` prøver avspillingen (bare i Debug-bygg).
+
+## Verdt å vite
+
+- **Lyden spilles av appen, ikke widgeten.** `AudioPlaybackIntent` vekker
+  appen i bakgrunnen. Derfor har den bakgrunnsmodusen `audio`.
+- **iOS bestemmer når widgeten henter nytt.** Den ber om hver halvtime. Å
+  åpne appen henter med en gang.
