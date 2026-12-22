@@ -7,7 +7,7 @@ struct Detaljside: View {
     @State private var bilde: UIImage?
 
     var body: some View {
-        List {
+        ScrollViewReader { rull in List {
             Section {
                 VStack(spacing: 6) {
                     // Den lille versjonen vises til den store er hentet.
@@ -32,7 +32,7 @@ struct Detaljside: View {
                 LabeledContent("Hørt på", value: fugl.antallDager == 1 ? "1 dag" : "\(fugl.antallDager) dager")
             }
             Section("Når på døgnet") {
-                Dogngraf(timer: fugl.timer)
+                Dogngraf(timer: fugl.timer).id("bunn")
             }
             Section {
                 ForEach(fugl.siste) { h in
@@ -52,10 +52,12 @@ struct Detaljside: View {
                 Section { Link("Les om arten på Wikipedia", destination: lenke) }
             }
         }
-        .defaultScrollAnchor(prove("-bunn") ? .bottom : .top)
         .navigationTitle(fugl.norsk)
         .navigationBarTitleDisplayMode(.inline)
-        .task { bilde = await stortBilde() }
+        .task {
+            bilde = await stortBilde()
+            if prove("-bunn") { rull.scrollTo("bunn", anchor: .top) }
+        } }
     }
 
     /// Søket går rett til artikkelen når det latinske navnet finnes der.

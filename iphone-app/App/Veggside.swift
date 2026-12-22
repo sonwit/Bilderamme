@@ -93,6 +93,9 @@ struct Veggside: View {
             arkiv = ny
             dagvalg.finnes(fra: ny.last?.dato)
             await vis()
+            // Fugleloggen går lenger tilbake enn arkivet kan gjøre, og styrer
+            // hvor langt det går an å bla.
+            if dagvalg.logg == nil { _ = try? await dagvalg.hentLogg() }
         } catch where Task.isCancelled {
             return
         } catch {

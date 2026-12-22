@@ -74,6 +74,9 @@ final class Spiller: NSObject, ObservableObject, AVAudioPlayerDelegate {
         WidgetCenter.shared.reloadAllTimelines()
     }
 
+    /// Om det faktisk kommer lyd, ikke bare om knappen sier det.
+    var spilles: Bool { avspiller?.isPlaying ?? false }
+
     /// Neste trykk på samme opptak fortsetter der det slapp.
     func pause() {
         onsket = nil

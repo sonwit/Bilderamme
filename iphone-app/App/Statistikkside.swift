@@ -11,12 +11,12 @@ struct Statistikkside: View {
 
     var body: some View {
         NavigationStack {
-            List {
+            ScrollViewReader { rull in List {
                 if let feil { Text(feil).foregroundStyle(.red) }
                 if let logg = dagvalg.logg { innhold(logg) }
             }
+            .task(id: bilderunde) { if prove("-bunn") { rull.scrollTo("bunn", anchor: .bottom) } } }
             .overlay { if dagvalg.logg == nil, feil == nil { ProgressView() } }
-            .defaultScrollAnchor(prove("-bunn") ? .bottom : .top)
             .navigationTitle("Statistikk")
             .navigationDestination(for: String.self) { latin in
                 if let f = dagvalg.logg?.fugl(latin) { Detaljside(fugl: f) }
@@ -64,6 +64,7 @@ struct Statistikkside: View {
             }
             .chartYAxis(.hidden)
             .frame(height: 150)
+            .id("bunn")
             .padding(.vertical, 6)
         }
         if !borte.isEmpty {

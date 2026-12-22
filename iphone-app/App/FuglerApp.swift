@@ -46,11 +46,15 @@ struct Rot: View {
         .environmentObject(dagvalg)
         .tint(.green)
         .sheet(isPresented: $visOppsett) { runde += 1 } content: { Oppsettside() }
-        .onChange(of: fase, initial: true) { forrige, _ in
-            if fase == .active, !visOppsett { runde += 1 }
+        .onChange(of: fase, initial: true) { forrige, ny in
+            if prove("-lyd") { NSLog("PROVE fase: \(ny), spiller: \(Spiller.felles.fil ?? "nei")") }
+            if ny == .active, !visOppsett { runde += 1 }
             // Bare når appen forlates. Startet fra widgeten er den i bakgrunnen
             // hele tiden, og da skal lyden få spille ferdig.
-            if fase == .background, forrige != .background { Spiller.felles.pause() }
+            if ny == .background, forrige != .background {
+                Spiller.felles.pause()
+                if prove("-lyd") { NSLog("PROVE pause: spiller \(Spiller.felles.spilles ? "fortsatt" : "ikke")") }
+            }
         }
         .onChange(of: fane) { Spiller.felles.pause() }
         .onChange(of: dagvalg.valgt) { Spiller.felles.pause() }

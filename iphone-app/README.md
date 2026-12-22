@@ -5,12 +5,12 @@ i dag, med bilde, klokkeslett og når de ble hørt sist før det. Spill av-knapp
 spiller opptaket fuglen ble hørt i, rett fra widgeten. Liten widget viser den
 siste fuglen, middels to og stor fem.
 
-Appen har tre faner: **Veggen** viser bildet på rammen, og **Fugler** viser alle
+Appen har tre faner: **Veggen** viser bildet på rammen, **Fugler** viser alle
 fuglene med lyd, og **Statistikk** viser månedens arter, nye arter og når på
 døgnet de høres. Trykk på bildet for full skjerm med zoom og deling, og på en
 fugl for større bilde, når på døgnet den høres og opptakene av den.
 
-Øverst i begge fanene velger du dag. Veggen viser da det siste bildet fra den
+Øverst i Veggen og Fugler velger du dag, felles for begge. Veggen viser da det siste bildet fra den
 dagen, og Fugler det som ble hørt.
 
 Før morgenens første fugl vises gårsdagen, med «i går» i overskriften.
