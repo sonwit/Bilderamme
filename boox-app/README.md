@@ -1,7 +1,20 @@
-# boox-app/: fuglene på et lesebrett
+# boox-app/: fuglene på Android og lesebrett
 
-En liten Android-app for Onyx Boox Go Color 7. Den henter bildene som
-allerede ligger åpent på nettsiden og i repoet, og setter dem på brettet:
+Android-utgaven av [`../iphone-app/`](../iphone-app/), med de samme tre fanene:
+**Veggen** viser bildet på rammen, **Fugler** viser fuglene med lyd, og
+**Statistikk** viser måneden. Øverst i Veggen og Fugler velger du dag, felles
+for begge. Trykk på en fugl for større bilde og de siste opptakene. Lyden
+settes på pause når du bytter fane eller forlater appen.
+
+Den virker på Android 12 og nyere. Trykk på tannhjulet for å legge inn
+adressen til webappen (`tools/frame_server.py`) og `FRAME_TOKEN`. Telefonen må
+nå serveren: hjemme på WiFi, ellers gjennom VPN. Tokenet gir også lov til å
+lage nye bilder og sende dem til rammen, så del det bare med dem du stoler på.
+
+## På et Boox-brett
+
+Appen er først laget for Onyx Boox Go Color 7. Bare der setter den også bilder
+på brettet. De hentes åpent fra nettsiden og repoet, uten serveren:
 
 | Når | Bilde | Byttes |
 |---|---|---|
@@ -16,7 +29,7 @@ tegning på nettsiden kan vises i hvile og avslått.
 ## Kjøre
 
 Krever JDK 17 og Android SDK, som `../kamera-app/`. Fra denne mappen, med
-brettet på USB:
+telefonen eller brettet på USB:
 
 ```bash
 export JAVA_HOME=/opt/homebrew/opt/openjdk@17/libexec/openjdk.jdk/Contents/Home
@@ -25,10 +38,12 @@ export ANDROID_HOME=/opt/homebrew/share/android-commandlinetools
 $ANDROID_HOME/platform-tools/adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
 
-Åpne appen én gang etterpå, så den faste jobben blir planlagt.
+Åpne appen én gang etterpå. På Boox planlegges den faste jobben da.
 
 ## Verdt å vite
 
+- **targetSdk 36 med vilje.** Fra 37 krever Android 17 en egen tillatelse for
+  å nå serveren på hjemmenettet.
 - **App Freeze:** Boox slår av nyinstallerte apper. «Dagens fugl» må unntas
   under Apps, App Management, App Freeze.
 - **Hvile og avslått** settes med signalet `onyx.action.SCREENSAVER`, som

@@ -1,4 +1,4 @@
-# iphone-app/: dagens fugler på hjem-skjermen
+# iphone-app/: fuglene på iPhone
 
 En iPhone-app med en widget i tre størrelser. Den viser fuglene som er hørt
 i dag, med bilde, klokkeslett og når de ble hørt sist før det. Spill av-knappen

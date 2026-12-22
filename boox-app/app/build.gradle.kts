@@ -1,5 +1,6 @@
 plugins {
     id("com.android.application")
+    id("org.jetbrains.kotlin.plugin.compose")
 }
 
 android {
@@ -9,13 +10,22 @@ android {
     defaultConfig {
         applicationId = "no.fugleramme.boox"
         minSdk = 31 // Boox Go Color 7 har Android 12
-        targetSdk = 37
-        versionCode = 2
-        versionName = "0.2"
+        // Med 37 krever Android 17 en egen tillatelse for å nå serveren på hjemmenettet.
+        targetSdk = 36
+        versionCode = 3
+        versionName = "0.3"
     }
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
+
+    buildFeatures { compose = true }
+}
+
+dependencies {
+    implementation(platform("androidx.compose:compose-bom:2026.08.00"))
+    implementation("androidx.compose.material3:material3")
+    implementation("androidx.activity:activity-compose:1.13.1")
 }
