@@ -1,9 +1,9 @@
 {
  "dato": "2026-12-21",
- "tegnet": "16:01",
- "periode": "07:40–15:58",
- "opptak": 14,
- "vaer": "Tåke · 1° · 0 m/s",
+ "tegnet": "07:07",
+ "periode": "07:40–20:58",
+ "opptak": 19,
+ "vaer": "Tåke · 1° · 1 m/s",
  "antall_arter": 10,
  "hoert": [
   {
@@ -159,6 +159,11 @@
   {"t": "12:59", "arter": [["Gråsisik", "Acanthis flammea", 84]]},
   {"t": "13:58", "arter": [["Kjøttmeis", "Parus major", 52]]},
   {"t": "14:58", "arter": []},
-  {"t": "15:58", "arter": []}
+  {"t": "15:58", "arter": []},
+  {"t": "16:58", "arter": []},
+  {"t": "17:58", "arter": []},
+  {"t": "18:58", "arter": []},
+  {"t": "19:58", "arter": []},
+  {"t": "20:58", "arter": []}
  ]
 }
