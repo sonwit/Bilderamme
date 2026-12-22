@@ -1,0 +1,5 @@
+# Lages av xcodegen fra project.yml.
+Fugler.xcodeproj/
+# Utviklerteamet ditt. Mal: Lokal.example.xcconfig.
+Lokal.xcconfig
+bygg/

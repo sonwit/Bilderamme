@@ -1,0 +1,4 @@
+<paths>
+    <!-- Bare bildene fra veggen kan deles. -->
+    <cache-path name="vegg" path="server/arkiv/" />
+</paths>
