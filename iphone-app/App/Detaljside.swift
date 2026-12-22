@@ -66,6 +66,7 @@ struct Detaljside: View {
                 Section { Link("Les om arten på Wikipedia", destination: lenke) }
             }
         }
+        .defaultScrollAnchor(prove("-bunn") ? .bottom : .top)
         .navigationTitle(fugl.norsk)
         .navigationBarTitleDisplayMode(.inline)
         .task { bilde = await stortBilde() }

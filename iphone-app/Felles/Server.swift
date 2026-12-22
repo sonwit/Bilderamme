@@ -31,12 +31,22 @@ enum Server {
         }
     }
 
-    /// Henter dagen og bildene som mangler, og lagrer begge til widgeten.
-    static func oppdater() async throws -> Fugledag {
-        let dag = try JSONDecoder().decode(Logg.self, from: await hent("api/fugler")).sisteDag()
+    /// Henter siste dag og bildene som mangler, og lagrer begge til widgeten.
+    static func oppdater() async throws -> Fugledag { try await hentLogg().dag() }
+
+    /// Hele loggen, så appen kan bla i dagene. Widgeten får siste dag.
+    static func hentLogg() async throws -> Logg {
+        let logg = try JSONDecoder().decode(Logg.self, from: await hent("api/fugler"))
+        let dag = logg.dag()
+        await hentBilder(dag.fugler)
+        try JSONEncoder().encode(dag).write(to: dagfil, options: .atomic)
+        return logg
+    }
+
+    static func hentBilder(_ fugler: [Fugl]) async {
         try? FileManager.default.createDirectory(at: bilder, withIntermediateDirectories: true)
         await withTaskGroup(of: Void.self) { g in
-            for f in dag.fugler where !FileManager.default.fileExists(atPath: bildefil(f).path) {
+            for f in fugler where !FileManager.default.fileExists(atPath: bildefil(f).path) {
                 g.addTask {
                     // Ikke alle arter har tegning. Da svarer serveren 404, og vi viser et merke.
                     guard let data = try? await hent("plansje/\(f.slug).png"),
@@ -45,8 +55,6 @@ enum Server {
                 }
             }
         }
-        try JSONEncoder().encode(dag).write(to: dagfil, options: .atomic)
-        return dag
     }
 
     static func lagret() -> Fugledag? {

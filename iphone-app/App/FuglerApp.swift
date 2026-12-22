@@ -29,6 +29,7 @@ struct Rot: View {
     @State private var visOppsett = Oppsett.adresse == nil
     /// Økes når fanene skal hente på nytt: appen åpnes, eller serveren er endret.
     @State private var runde = 0
+    @StateObject private var dagvalg = Dagvalg()
 
     var body: some View {
         TabView(selection: $fane) {
@@ -39,6 +40,7 @@ struct Rot: View {
                 Fugleside(runde: runde, visOppsett: $visOppsett)
             }
         }
+        .environmentObject(dagvalg)
         .tint(.green)
         .sheet(isPresented: $visOppsett) { runde += 1 } content: { Oppsettside() }
         .onChange(of: fase, initial: true) { forrige, _ in
@@ -48,6 +50,7 @@ struct Rot: View {
             if fase == .background, forrige != .background { Spiller.felles.pause() }
         }
         .onChange(of: fane) { Spiller.felles.pause() }
+        .onChange(of: dagvalg.valgt) { Spiller.felles.pause() }
     }
 }
 
@@ -55,6 +58,8 @@ struct Fugleside: View {
     let runde: Int
     @Binding var visOppsett: Bool
     @ObservedObject private var spiller = Spiller.felles
+    @EnvironmentObject private var dagvalg: Dagvalg
+    @State private var logg: Logg?
     @State private var dag = Server.lagret()
     @State private var feil: String?
     @State private var sti = prove("-detalj") ? Array((Server.lagret()?.fugler ?? []).prefix(1)) : []
@@ -62,6 +67,7 @@ struct Fugleside: View {
     var body: some View {
         NavigationStack(path: $sti) {
             List {
+                Section { Dagvelger().listRowBackground(Color.clear).listRowInsets(EdgeInsets()) }
                 if let feil { Text(feil).foregroundStyle(.red) }
                 ForEach(dag?.fugler ?? []) { f in
                     NavigationLink(value: f) { HStack(spacing: 14) {
@@ -80,21 +86,40 @@ struct Fugleside: View {
             }
             .overlay {
                 if dag?.fugler.isEmpty ?? true, feil == nil {
-                    ContentUnavailableView("Ingen fugler ennå", systemImage: "bird")
+                    ContentUnavailableView(dagvalg.valgt == nil ? "Ingen fugler ennå" : "Ingen fugler hørt denne dagen", systemImage: "bird")
                 }
             }
             .navigationDestination(for: Fugl.self) { Detaljside(fugl: $0) }
-            .navigationTitle(dag.map { "Fugler \(Dato.kort($0.dato))" } ?? "Fugler")
+            .navigationTitle(dag.flatMap { $0.dato.isEmpty ? nil : "Fugler \(Dato.kort($0.dato))" } ?? "Fugler")
             .toolbar { Button("Server", systemImage: "gearshape") { visOppsett = true } }
             .refreshable { await hent() }
         }
         .task(id: runde) { if runde > 0 { await hent() } }
+        .task(id: dagvalg.valgt) { await vis() }
+    }
+
+    /// Viser den valgte dagen fra loggen vi alt har hentet.
+    private func vis() async {
+        let valgt = dagvalg.valgt
+        guard let logg else {
+            // Uten logg har vi bare siste dag, og den skal ikke stå under feil dato.
+            dag = valgt == nil ? Server.lagret() : nil
+            return
+        }
+        let ny = logg.dag(valgt)
+        await Server.hentBilder(ny.fugler)
+        // Brukeren kan ha bladd videre mens bildene ble hentet.
+        if valgt == dagvalg.valgt { dag = ny }
     }
 
     private func hent() async {
         do {
-            dag = try await Server.oppdater()
+            let ny = try await Server.hentLogg()
+            logg = ny
+            dagvalg.finnes(fra: ny.opptak.map(\.d).filter { !$0.isEmpty }.min())
+            await vis()
             feil = nil
+            if prove("-lyd"), let fil = dag?.fugler.first?.lydfil { try await Spiller.felles.veksle(fil) }
         } catch where Task.isCancelled {
             return
         } catch {

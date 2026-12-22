@@ -64,15 +64,16 @@ struct Logg: Decodable {
     /// Samme grense som dagsoversikten på serveren kaller sikker (SIKKER i dag.py).
     static let sikker = 0.5
 
-    /// Siste dag med fugl: i dag, eller i går før morgenens første opptak.
-    func sisteDag(naa: Date = .now) -> Fugledag {
+    /// Den valgte dagen, ellers siste dag med fugl: i dag, eller i går før
+    /// morgenens første opptak.
+    func dag(_ valgt: String? = nil, naa: Date = .now) -> Fugledag {
         var treff: [String: [(opptak: Opptak, sikkerhet: Double)]] = [:]
         for o in opptak {
             for a in o.a where a.sikkerhet >= Self.sikker {
                 treff[a.latin, default: []].append((o, a.sikkerhet))
             }
         }
-        let dato = treff.values.joined().map(\.opptak.d).max() ?? ""
+        let dato = valgt ?? treff.values.joined().map(\.opptak.d).max() ?? ""
         let fugler = treff.compactMap { latin, alle -> Fugl? in
             let idag = alle.filter { $0.opptak.d == dato }
             guard !idag.isEmpty else { return nil }
@@ -107,6 +108,8 @@ enum Dato {
         f.dateFormat = mal
         return f
     }
+
+    static func iso(_ d: Date) -> String { formaterer("yyyy-MM-dd").string(from: d) }
 
     static func fra(_ iso: String) -> Date? { formaterer("yyyy-MM-dd").date(from: iso) }
 

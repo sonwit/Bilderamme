@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// Bildet på rammen: det nyeste i arkivet på serveren.
+/// Bildet på rammen: det nyeste i arkivet på serveren, eller det siste fra valgt dag.
 struct Veggbilde: Codable {
     let name: String
     let subject: String
@@ -8,9 +8,10 @@ struct Veggbilde: Codable {
 
     private struct Arkiv: Decodable { let images: [Veggbilde] }
 
-    private static let mappe = URL.cachesDirectory.appending(path: "vegg")
-    var fil: URL { Self.mappe.appending(path: name) }
+    var fil: URL { URL.cachesDirectory.appending(path: "vegg-" + name) }
+    var dato: String { String(when.prefix(10)) }
 
+    /// Det nyeste bildet fra forrige gang, så fanen ikke er tom uten nett.
     static func lagret() -> Veggbilde? {
         guard let data = UserDefaults.standard.data(forKey: "vegg"),
               let v = try? JSONDecoder().decode(Veggbilde.self, from: data),
@@ -18,24 +19,23 @@ struct Veggbilde: Codable {
         return v
     }
 
-    static func hent() async throws -> Veggbilde? {
-        let arkiv = try JSONDecoder().decode(Arkiv.self, from: await Server.hent("api/images"))
-        guard let ny = arkiv.images.first else { return nil }
-        // Bildet er på flere MB, så det hentes bare når det er et annet enn sist.
-        if !FileManager.default.fileExists(atPath: ny.fil.path) {
-            let data = try await Server.hent("arkiv/\(ny.name)", frist: 60)
-            try? FileManager.default.removeItem(at: mappe)
-            try FileManager.default.createDirectory(at: mappe, withIntermediateDirectories: true)
-            try data.write(to: ny.fil, options: .atomic)
-        }
-        UserDefaults.standard.set(try JSONEncoder().encode(ny), forKey: "vegg")
-        return ny
+    /// Hele arkivet, nyeste først.
+    static func arkiv() async throws -> [Veggbilde] {
+        try JSONDecoder().decode(Arkiv.self, from: await Server.hent("api/images")).images
+    }
+
+    /// Bildet er på flere MB, så det hentes bare én gang. iOS rydder i mappen ved behov.
+    func last() async throws {
+        if FileManager.default.fileExists(atPath: fil.path) { return }
+        try await Server.hent("arkiv/\(name)", frist: 60).write(to: fil, options: .atomic)
     }
 }
 
 struct Veggside: View {
     let runde: Int
     @Binding var visOppsett: Bool
+    @EnvironmentObject private var dagvalg: Dagvalg
+    @State private var arkiv: [Veggbilde]?
     @State private var vegg = Veggbilde.lagret()
     @State private var feil: String?
     @State private var henter = false
@@ -45,6 +45,7 @@ struct Veggside: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
+                    Dagvelger()
                     if let feil { Text(feil).foregroundStyle(.red) }
                     if let vegg, let bilde = UIImage(contentsOfFile: vegg.fil.path) {
                         Button { fullskjerm = true } label: {
@@ -64,7 +65,7 @@ struct Veggside: View {
             }
             .overlay {
                 if vegg == nil, feil == nil {
-                    if henter { ProgressView() } else { ContentUnavailableView("Ikke noe bilde ennå", systemImage: "photo.artframe") }
+                    if henter { ProgressView() } else { ContentUnavailableView(dagvalg.valgt == nil ? "Ikke noe bilde ennå" : "Ikke noe bilde denne dagen", systemImage: "photo.artframe") }
                 }
             }
             .navigationTitle("Veggen")
@@ -75,6 +76,7 @@ struct Veggside: View {
             }
         }
         .task(id: runde) { if runde > 0 { await hent() } }
+        .task(id: dagvalg.valgt) { await vis() }
     }
 
     /// «2026-12-22 09:37» -> «I dag 09:37»
@@ -86,11 +88,39 @@ struct Veggside: View {
     }
 
     private func hent() async {
+        do {
+            let ny = try await Veggbilde.arkiv()
+            arkiv = ny
+            dagvalg.finnes(fra: ny.last?.dato)
+            await vis()
+        } catch where Task.isCancelled {
+            return
+        } catch {
+            feil = error.localizedDescription
+        }
+    }
+
+    private func vis() async {
+        let valgt = dagvalg.valgt
+        guard let arkiv else {
+            if valgt != nil { vegg = nil }
+            return
+        }
+        guard let ny = valgt.map({ d in arkiv.first { $0.dato == d } }) ?? arkiv.first else {
+            vegg = nil
+            feil = nil
+            return
+        }
+        if vegg?.dato != ny.dato { vegg = nil }
         henter = true
         defer { henter = false }
         do {
-            vegg = try await Veggbilde.hent()
+            try await ny.last()
+            // Brukeren kan ha bladd videre mens bildet ble hentet.
+            guard valgt == dagvalg.valgt else { return }
+            vegg = ny
             feil = nil
+            if valgt == nil { UserDefaults.standard.set(try JSONEncoder().encode(ny), forKey: "vegg") }
         } catch where Task.isCancelled {
             return
         } catch {

@@ -121,7 +121,7 @@ struct Widgetvisning: View {
                 Spacer()
                 // Gammelt innhold skal ikke se ferskt ut når serveren ikke svarer.
                 if naa.timeIntervalSince(dag.hentet) > 3 * 3600 {
-                    Text("hentet \(Dato.kort(iso(dag.hentet), naa: naa)) \(Dato.klokke(dag.hentet))")
+                    Text("hentet \(Dato.kort(Dato.iso(dag.hentet), naa: naa)) \(Dato.klokke(dag.hentet))")
                 } else if rest > 0 {
                     Text("+\(rest) til")
                 }
@@ -134,6 +134,4 @@ struct Widgetvisning: View {
             if vises.count < plass { Spacer(minLength: 0).layoutPriority(1) }
         }
     }
-
-    private func iso(_ d: Date) -> String { d.formatted(.iso8601.year().month().day().dateSeparator(.dash)) }
 }

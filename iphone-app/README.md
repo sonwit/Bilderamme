@@ -9,6 +9,9 @@ Appen har to faner: **Veggen** viser bildet på rammen, og **Fugler** viser alle
 fuglene med lyd. Trykk på bildet for full skjerm med zoom og deling, og på en
 fugl for større bilde, når på døgnet den høres og opptakene av den.
 
+Øverst i begge fanene velger du dag. Veggen viser da det siste bildet fra den
+dagen, og Fugler det som ble hørt.
+
 Før morgenens første fugl vises gårsdagen, med «i går» i overskriften.
 
 ## Hvor dataene kommer fra
@@ -37,7 +40,8 @@ hører til ett Apple-team. Bygger du med et annet, må de byttes i
 
 I simulatoren viser startargumentet `-widgeter` alle tre størrelsene i appen,
 og `-spill` prøver avspillingen. `-fugler`, `-detalj` og `-fullskjerm` åpner
-de andre sidene (alle bare i Debug-bygg).
+de andre sidene, `-lyd` spiller første fugl, og `-dato 2026-12-15` velger dag
+(alle bare i Debug-bygg).
 
 ## Verdt å vite
 
