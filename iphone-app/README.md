@@ -5,8 +5,9 @@ i dag, med bilde, klokkeslett og når de ble hørt sist før det. Spill av-knapp
 spiller opptaket fuglen ble hørt i, rett fra widgeten. Liten widget viser den
 siste fuglen, middels to og stor fem.
 
-Appen har to faner: **Veggen** viser bildet på rammen, og **Fugler** viser alle
-fuglene med lyd. Trykk på bildet for full skjerm med zoom og deling, og på en
+Appen har tre faner: **Veggen** viser bildet på rammen, og **Fugler** viser alle
+fuglene med lyd, og **Statistikk** viser månedens arter, nye arter og når på
+døgnet de høres. Trykk på bildet for full skjerm med zoom og deling, og på en
 fugl for større bilde, når på døgnet den høres og opptakene av den.
 
 Øverst i begge fanene velger du dag. Veggen viser da det siste bildet fra den
@@ -39,7 +40,7 @@ hører til ett Apple-team. Bygger du med et annet, må de byttes i
 `project.yml` og `Felles/Oppsett.swift`.
 
 I simulatoren viser startargumentet `-widgeter` alle tre størrelsene i appen,
-og `-spill` prøver avspillingen. `-fugler`, `-detalj` og `-fullskjerm` åpner
+og `-spill` prøver avspillingen. `-fugler`, `-detalj`, `-statistikk`, `-fullskjerm` og `-bunn` åpner
 de andre sidene, `-lyd` spiller første fugl, og `-dato 2026-12-15` velger dag
 (alle bare i Debug-bygg).
 

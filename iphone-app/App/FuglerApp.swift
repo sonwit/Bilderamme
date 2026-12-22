@@ -25,7 +25,7 @@ func prove(_ argument: String) -> Bool {
 
 struct Rot: View {
     @Environment(\.scenePhase) private var fase
-    @State private var fane = prove("-fugler") ? 1 : 0
+    @State private var fane = prove("-fugler") ? 1 : prove("-statistikk") ? 2 : 0
     @State private var visOppsett = Oppsett.adresse == nil
     /// Økes når fanene skal hente på nytt: appen åpnes, eller serveren er endret.
     @State private var runde = 0
@@ -38,6 +38,9 @@ struct Rot: View {
             }
             Tab("Fugler", systemImage: "bird", value: 1) {
                 Fugleside(runde: runde, visOppsett: $visOppsett)
+            }
+            Tab("Statistikk", systemImage: "chart.bar.xaxis", value: 2) {
+                Statistikkside(runde: runde)
             }
         }
         .environmentObject(dagvalg)
@@ -59,7 +62,6 @@ struct Fugleside: View {
     @Binding var visOppsett: Bool
     @ObservedObject private var spiller = Spiller.felles
     @EnvironmentObject private var dagvalg: Dagvalg
-    @State private var logg: Logg?
     @State private var dag = Server.lagret()
     @State private var feil: String?
     @State private var sti = prove("-detalj") ? Array((Server.lagret()?.fugler ?? []).prefix(1)) : []
@@ -71,7 +73,7 @@ struct Fugleside: View {
                 if let feil { Text(feil).foregroundStyle(.red) }
                 ForEach(dag?.fugler ?? []) { f in
                     NavigationLink(value: f) { HStack(spacing: 14) {
-                        Fuglebilde(fugl: f, side: 84)
+                        Fuglebilde(slug: f.slug, side: 84)
                         VStack(alignment: .leading, spacing: 3) {
                             Text(f.norsk).font(.headline)
                             Text(f.latin).font(.subheadline).italic().foregroundStyle(.secondary)
@@ -101,22 +103,20 @@ struct Fugleside: View {
     /// Viser den valgte dagen fra loggen vi alt har hentet.
     private func vis() async {
         let valgt = dagvalg.valgt
-        guard let logg else {
+        guard let logg = dagvalg.logg else {
             // Uten logg har vi bare siste dag, og den skal ikke stå under feil dato.
             dag = valgt == nil ? Server.lagret() : nil
             return
         }
         let ny = logg.dag(valgt)
-        await Server.hentBilder(ny.fugler)
+        await Server.hentBilder(ny.fugler.map(\.slug))
         // Brukeren kan ha bladd videre mens bildene ble hentet.
         if valgt == dagvalg.valgt { dag = ny }
     }
 
     private func hent() async {
         do {
-            let ny = try await Server.hentLogg()
-            logg = ny
-            dagvalg.finnes(fra: ny.opptak.map(\.d).filter { !$0.isEmpty }.min())
+            _ = try await dagvalg.hentLogg()
             await vis()
             feil = nil
             if prove("-lyd"), let fil = dag?.fugler.first?.lydfil { try await Spiller.felles.veksle(fil) }

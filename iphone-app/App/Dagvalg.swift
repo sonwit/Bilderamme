@@ -7,12 +7,21 @@ final class Dagvalg: ObservableObject {
     @Published var valgt: String?
     /// Første dag det finnes noe å vise for.
     @Published private(set) var forste: String
+    /// Hele fugleloggen, felles for listen og statistikken.
+    @Published private(set) var logg: Logg?
 
     init() {
         forste = UserDefaults.standard.string(forKey: "forsteDag") ?? Dato.iso(.now)
         #if DEBUG
         valgt = UserDefaults.standard.string(forKey: "dato")
         #endif
+    }
+
+    func hentLogg() async throws -> Logg {
+        let ny = try await Server.hentLogg()
+        logg = ny
+        finnes(fra: ny.opptak.map(\.d).filter { !$0.isEmpty }.min())
+        return ny
     }
 
     func finnes(fra dato: String?) {
@@ -60,11 +69,7 @@ struct Dagvelger: View {
     }
 
     private func pil(_ ikon: String, _ navn: String, _ dager: Int) -> some View {
-        Button { dagvalg.flytt(dager) } label: {
-            Image(systemName: ikon).font(.headline).frame(width: 44, height: 44)
-                .background(.tint.opacity(0.14), in: .circle)
-        }
-        .accessibilityLabel(navn)
+        Pilknapp(ikon: ikon, navn: navn) { dagvalg.flytt(dager) }
     }
 
     private var kalender: some View {

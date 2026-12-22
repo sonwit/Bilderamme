@@ -2,12 +2,12 @@ import SwiftUI
 import WidgetKit
 
 struct Fuglebilde: View {
-    let fugl: Fugl
+    let slug: String
     let side: CGFloat
 
     var body: some View {
         Group {
-            if let b = Server.bilde(fugl) {
+            if let b = Server.bilde(slug) {
                 Image(uiImage: b).resizable().widgetAccentedRenderingMode(.fullColor).scaledToFit().padding(side * 0.06)
             } else {
                 Image(systemName: "bird.fill").font(.system(size: side * 0.42)).foregroundStyle(.gray)
@@ -59,7 +59,7 @@ struct Fuglerad: View {
 
     var body: some View {
         HStack(spacing: 10) {
-            Fuglebilde(fugl: fugl, side: side)
+            Fuglebilde(slug: fugl.slug, side: side)
             VStack(alignment: .leading, spacing: 1) {
                 Text(fugl.norsk).font(.subheadline.weight(.semibold)).lineLimit(1)
                 Text(fugl.naar(naa)).font(.caption).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.8)
@@ -101,7 +101,7 @@ struct Widgetvisning: View {
         let f = dag.fugler[0]
         return VStack(alignment: .leading, spacing: 2) {
             HStack(alignment: .top) {
-                Fuglebilde(fugl: f, side: 70)
+                Fuglebilde(slug: f.slug, side: 70)
                 Spacer()
                 Spillknapp(fugl: f, spiller: spilles == f.lydfil)
             }

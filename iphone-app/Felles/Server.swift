@@ -38,20 +38,20 @@ enum Server {
     static func hentLogg() async throws -> Logg {
         let logg = try JSONDecoder().decode(Logg.self, from: await hent("api/fugler"))
         let dag = logg.dag()
-        await hentBilder(dag.fugler)
+        await hentBilder(dag.fugler.map(\.slug))
         try JSONEncoder().encode(dag).write(to: dagfil, options: .atomic)
         return logg
     }
 
-    static func hentBilder(_ fugler: [Fugl]) async {
+    static func hentBilder(_ arter: [String]) async {
         try? FileManager.default.createDirectory(at: bilder, withIntermediateDirectories: true)
         await withTaskGroup(of: Void.self) { g in
-            for f in fugler where !FileManager.default.fileExists(atPath: bildefil(f).path) {
+            for slug in arter where !FileManager.default.fileExists(atPath: bildefil(slug).path) {
                 g.addTask {
                     // Ikke alle arter har tegning. Da svarer serveren 404, og vi viser et merke.
-                    guard let data = try? await hent("plansje/\(f.slug).png"),
+                    guard let data = try? await hent("plansje/\(slug).png"),
                           let lite = forminsk(data) else { return }
-                    try? lite.write(to: bildefil(f), options: .atomic)
+                    try? lite.write(to: bildefil(slug), options: .atomic)
                 }
             }
         }
@@ -61,9 +61,9 @@ enum Server {
         (try? Data(contentsOf: dagfil)).flatMap { try? JSONDecoder().decode(Fugledag.self, from: $0) }
     }
 
-    static func bilde(_ f: Fugl) -> UIImage? { UIImage(contentsOfFile: bildefil(f).path) }
+    static func bilde(_ slug: String) -> UIImage? { UIImage(contentsOfFile: bildefil(slug).path) }
 
-    private static func bildefil(_ f: Fugl) -> URL { bilder.appending(path: f.slug + ".png") }
+    private static func bildefil(_ slug: String) -> URL { bilder.appending(path: slug + ".png") }
 
     /// En widget får bare rundt 30 MB minne, så bildene lagres små.
     private static func forminsk(_ data: Data) -> Data? {

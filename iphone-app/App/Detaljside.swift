@@ -1,4 +1,3 @@
-import Charts
 import SwiftUI
 
 /// Alt hagen vet om én art.
@@ -12,7 +11,7 @@ struct Detaljside: View {
             Section {
                 VStack(spacing: 6) {
                     // Den lille versjonen vises til den store er hentet.
-                    if let b = bilde ?? Server.bilde(fugl) {
+                    if let b = bilde ?? Server.bilde(fugl.slug) {
                         Image(uiImage: b).resizable().scaledToFit().frame(maxWidth: .infinity).frame(height: 280)
                             .padding(12)
                             .background(.white, in: .rect(cornerRadius: 20))
@@ -33,20 +32,7 @@ struct Detaljside: View {
                 LabeledContent("Hørt på", value: fugl.antallDager == 1 ? "1 dag" : "\(fugl.antallDager) dager")
             }
             Section("Når på døgnet") {
-                Chart(Array(fugl.timer.enumerated()), id: \.offset) { time, antall in
-                    BarMark(x: .value("Time", Double(time) + 0.5), y: .value("Opptak", antall), width: 9)
-                        .cornerRadius(2)
-                }
-                .chartXScale(domain: 0...24)
-                .chartXAxis {
-                    AxisMarks(values: [0, 6, 12, 18, 24]) { v in
-                        AxisGridLine()
-                        AxisValueLabel { if let t = v.as(Int.self) { Text(String(format: "%02d", t)) } }
-                    }
-                }
-                .chartYAxis { AxisMarks(values: .automatic(desiredCount: 3)) }
-                .frame(height: 130)
-                .padding(.vertical, 6)
+                Dogngraf(timer: fugl.timer)
             }
             Section {
                 ForEach(fugl.siste) { h in

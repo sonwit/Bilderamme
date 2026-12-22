@@ -99,6 +99,12 @@ struct Logg: Decodable {
         .sorted { ($1.tider.last!, $0.norsk) < ($0.tider.last!, $1.norsk) }
         return Fugledag(dato: dato, fugler: fugler, hentet: naa)
     }
+
+    /// Én art, sett fra den siste dagen den ble hørt.
+    func fugl(_ latin: String) -> Fugl? {
+        let sist = opptak.filter { $0.a.contains { $0.latin == latin && $0.sikkerhet >= Self.sikker } }.map(\.d).max()
+        return sist.flatMap { dag($0).fugler.first { $0.latin == latin } }
+    }
 }
 
 enum Dato {
@@ -127,6 +133,13 @@ enum Dato {
 
     /// «27. juli 2026»
     static func lang(_ iso: String) -> String { fra(iso).map(formaterer("d. MMMM yyyy").string(from:)) ?? iso }
+
+    /// «2026-12» -> «Desember 2026», eller «des.»
+    static func maaned(_ m: String, kort: Bool = false) -> String {
+        guard let d = fra(m + "-01") else { return m }
+        let s = formaterer(kort ? "MMM" : "LLLL yyyy").string(from: d)
+        return kort ? s : s.prefix(1).uppercased() + s.dropFirst()
+    }
 
     static func klokke(_ d: Date) -> String { formaterer("HH:mm").string(from: d) }
 }
