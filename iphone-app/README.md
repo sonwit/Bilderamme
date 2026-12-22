@@ -23,7 +23,8 @@ sikkerhet er med, samme grense som dagsoversikten. Serveren sletter lyden
 etter 21 dager, og arter uten tegning får et fuglemerke.
 
 Adressen og `FRAME_TOKEN` legges inn i appen. Tokenet ligger i nøkkelringen
-på telefonen. Telefonen må nå serveren: hjemme på WiFi, ellers gjennom VPN.
+på telefonen. Telefonen må nå serveren: hjemme på WiFi, eller hvor som helst
+med Tailscale og adressen `server.tailnettet.ts.net:8090`.
 
 ## Kjøre
 
