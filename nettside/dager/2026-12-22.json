@@ -1,0 +1,58 @@
+{
+ "dato": "2026-12-22",
+ "tegnet": "09:37",
+ "periode": "07:41–09:29",
+ "opptak": 4,
+ "vaer": "Tåke · 1° · 1 m/s",
+ "antall_arter": 5,
+ "hoert": [
+  {
+   "nr": 1,
+   "norsk": "Kjernebiter",
+   "latin": "Coccothraustes coccothraustes",
+   "sikkerhet": 74,
+   "tid": "08:58",
+   "belegg": "1 ggr",
+   "boks": [
+    619,
+    1203,
+    822,
+    1375
+   ],
+   "merke": [
+    664,
+    1382
+   ]
+  },
+  {
+   "nr": 2,
+   "norsk": "Pilfink",
+   "latin": "Passer montanus",
+   "sikkerhet": 69,
+   "tid": "09:29",
+   "belegg": "1 ggr",
+   "boks": [
+    289,
+    1227,
+    450,
+    1373
+   ],
+   "merke": [
+    314,
+    1386
+   ]
+  }
+ ],
+ "ogsaa": [
+  "Gråsisik",
+  "Kjøttmeis",
+  "Svarttrost"
+ ],
+ "bilde": "2026-12-22.png",
+ "doegn": [
+  {"t": "07:41", "arter": []},
+  {"t": "07:59", "arter": []},
+  {"t": "08:58", "arter": [["Kjernebiter", "Coccothraustes coccothraustes", 74]]},
+  {"t": "09:29", "arter": [["Pilfink", "Passer montanus", 69]]}
+ ]
+}
