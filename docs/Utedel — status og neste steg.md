@@ -16,7 +16,7 @@ BirdNET kjører **på hjemmeserveren**, ikke på Pi-en. Pi-en er en tynn lydsens
 [Pi ute]   cron → arecord 60 s (INMP441, S16_LE 48 kHz) → helse-sidecar
            → scp til serveren (fartsbegrenset) → ssh-trigger analysen
            (feiler nettet: opptaket køes lokalt og sendes ved neste økt)
-[Server]   birdnet_analyze.py (venv-birdnet, lat 60.09 lon 10.93, min_conf 0.25,
+[Server]   birdnet_analyze.py (venv-birdnet, lat 59.98 lon 10.93, min_conf 0.25,
            peak-normaliserer svake opptak)
              → data/observations.jsonl  (én linje per opptak, for godt)
              → birds.json               (DAGENS aggregerte artsliste)

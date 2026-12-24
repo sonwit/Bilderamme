@@ -60,7 +60,7 @@ BirdNET kjører på **hjemmeserveren**, ikke på Pi-en. Pi-en er en tynn lydsens
 ## Viktige filer (repo `~/workspace/fugleramme`, speilet til `/opt/fugleramme` på server via `deploy/deploy.sh`)
 
 - `tools/generate_daily_image.py` — dagens bilde. `get_weather()` (Open-Meteo,
-  lat 60.09 lon 10.93), `build_prompt(weather, subject, style, ref, daily_subject)`,
+  lat 59.98 lon 10.93), `build_prompt(weather, subject, style, ref, daily_subject)`,
   `DAILY_SUBJECTS` (tilfeldige fugler) + `STYLES` (tilfeldig stil), `generate_image()`
   (Gemini `gemini-2.5-flash-image`, retry på 503), `fit_to_screen()` (1200x1600),
   `to_epaper()` (Atkinson-dither → 6 farger → 960000 byte), `archive_original()`
@@ -96,7 +96,7 @@ BirdNET kjører på **hjemmeserveren**, ikke på Pi-en. Pi-en er en tynn lydsens
 Bygg og test på Pi 3-en (192.168.1.225) + serveren (192.168.1.38). Foreslått:
 
 1. **Server: `birdnet_analyze.py`** (kjøres i `venv-birdnet`). Input: WAV-sti.
-   Kjør BirdNET med `lat=60.09, lon=10.93, date=today, min_conf≈0.25` (norsk
+   Kjør BirdNET med `lat=59.98, lon=10.93, date=today, min_conf≈0.25` (norsk
    steds-filter → bare plausible arter). Skriv **`birds.json`** (f.eks.
    `/opt/fugleramme/birds.json`): liste over arter `{common_name, scientific_name,
    confidence}`, dedupet, sortert synkende, + tidsstempel. Baser deg på
