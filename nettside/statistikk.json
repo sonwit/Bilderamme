@@ -5,10 +5,10 @@
  "terskel": 0.5,
  "arter": {
   "Pica pica": {
-   "dager": 76,
+   "dager": 77,
    "beste": 1.0,
    "foerst": "2026-07-27",
-   "sist": "2026-12-22"
+   "sist": "2026-12-24"
   },
   "Chloris chloris": {
    "dager": 49,
@@ -17,22 +17,22 @@
    "sist": "2026-12-21"
   },
   "Parus major": {
-   "dager": 40,
+   "dager": 41,
    "beste": 0.99,
    "foerst": "2026-08-03",
-   "sist": "2026-12-21"
+   "sist": "2026-12-24"
+  },
+  "Acanthis flammea": {
+   "dager": 32,
+   "beste": 0.99,
+   "foerst": "2026-08-27",
+   "sist": "2026-12-24"
   },
   "Dryobates minor": {
    "dager": 32,
    "beste": 0.84,
    "foerst": "2026-08-04",
    "sist": "2026-12-14"
-  },
-  "Acanthis flammea": {
-   "dager": 31,
-   "beste": 0.99,
-   "foerst": "2026-08-27",
-   "sist": "2026-12-23"
   },
   "Pyrrhula pyrrhula": {
    "dager": 30,
@@ -70,29 +70,29 @@
    "foerst": "2026-08-25",
    "sist": "2026-11-10"
   },
+  "Corvus corone": {
+   "dager": 11,
+   "beste": 0.85,
+   "foerst": "2026-11-08",
+   "sist": "2026-12-24"
+  },
   "Dendrocopos major": {
    "dager": 11,
    "beste": 0.82,
    "foerst": "2026-08-07",
    "sist": "2026-12-21"
   },
-  "Corvus corone": {
+  "Corvus cornix": {
    "dager": 10,
-   "beste": 0.85,
-   "foerst": "2026-11-08",
-   "sist": "2026-12-14"
+   "beste": 0.84,
+   "foerst": "2026-08-29",
+   "sist": "2026-12-24"
   },
   "Fringilla coelebs": {
    "dager": 9,
    "beste": 0.86,
    "foerst": "2026-08-26",
    "sist": "2026-12-09"
-  },
-  "Corvus cornix": {
-   "dager": 9,
-   "beste": 0.84,
-   "foerst": "2026-08-29",
-   "sist": "2026-11-28"
   },
   "Turdus merula": {
    "dager": 8,
@@ -160,6 +160,12 @@
    "foerst": "2026-10-04",
    "sist": "2026-12-06"
   },
+  "Coccothraustes coccothraustes": {
+   "dager": 4,
+   "beste": 0.74,
+   "foerst": "2026-11-15",
+   "sist": "2026-12-24"
+  },
   "Loxia leucoptera": {
    "dager": 4,
    "beste": 0.73,
@@ -171,12 +177,6 @@
    "beste": 0.59,
    "foerst": "2026-08-04",
    "sist": "2026-12-10"
-  },
-  "Coccothraustes coccothraustes": {
-   "dager": 3,
-   "beste": 0.74,
-   "foerst": "2026-11-15",
-   "sist": "2026-12-22"
   },
   "Phoenicurus phoenicurus": {
    "dager": 3,
