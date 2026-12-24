@@ -3,6 +3,8 @@
 En e-ink-bilderamme på veggen som hver morgen viser hvilke fugler som faktisk
 ble hørt i hagen, tegnet i stil med gamle fuglebøker.
 
+<img src="nettside/bilder/ramme.jpg" width="420" alt="Rammen 24. september 2026: skjære og gransanger på en bjørkegren, med artslisten til venstre">
+
 Ute henger en liten solcelledrevet lytter. Den våkner etter en plan som følger
 soloppgangen, tar opp ett minutt lyd og sender det til en hjemmeserver.
 Serveren kjenner igjen artene med BirdNET, henter været fra yr, setter dagens
@@ -50,6 +52,19 @@ klokke, plan eller nett for å vise det det sist fikk.
 | Server | Alt er Python, og sidene som serveres er ren standardbibliotek. Den daglige kjeden, lyd og arter, webappen, helsesiden og vakten. | [tools/README.md](tools/README.md), [deploy/README.md](deploy/README.md) |
 | Kamera | En Android-app som overvåker hagen på 1x og tar telebilde ved materen når noe rører seg. Bildene analyseres på serveren. Forgjengeren på Raspberry Pi ligger i `kamera/`. | [kamera-app/README.md](kamera-app/README.md) |
 | Plansjer | Skannede plansjer fra Wikimedia Commons, én 1:1-fugl per art med fotpunktet sitt, og grenmalene for årstidene. | [plates/README.md](plates/README.md) |
+
+## Hvor du kan begynne å lese
+
+Alt på serveren er Python. Disse filene viser best hvordan det henger sammen:
+
+- [`tools/lydkvalitet.py`](tools/lydkvalitet.py) skiller fuglelyd fra sus i
+  mikrofonen. Den ble skrevet etter en uke med falsk dvergspett på veggen, og
+  tersklene er målt på opptakene fra de dagene.
+- [`tools/lytteplan.py`](tools/lytteplan.py) regner ut soloppgangen og veier
+  tett lytting mot batteriet.
+- [`tools/compose_branch.py`](tools/compose_branch.py) setter fuglene på
+  grenen og måler resultatet før et AI-retusjert bilde godtas.
+- [`test/`](test/) har testene. Flere av dem er feil som faktisk skjedde.
 
 ## Valgene, og hvorfor
 
@@ -147,6 +162,18 @@ derfor etter det som *ikke* skjer, og er ellers helt stille.
 Koordinatene for hagen, stedsnavnet på siden og kontakten i User-Agent leses fra
 miljøet (`tools/oppsett.py`), så ingenting personlig trenger å stå i koden.
 
+## Tester
+
+```bash
+pip install --group test      # pip 25.1 eller nyere
+ruff check .
+pytest
+```
+
+Testene dekker logikken som kan kjøres uten nett, brett og modeller:
+lytteplanen, susfilteret, artsutvalget, panelformatet og værsiden. De kjører i
+GitHub Actions når koden endres.
+
 ## Mappene
 
 | Mappe | Innhold |
@@ -163,7 +190,7 @@ miljøet (`tools/oppsett.py`), så ingenting personlig trenger å stå i koden.
 | `design/` | Artboards for de tre layoutretningene. [README](design/README.md) |
 | `nettside/` | Produktsiden på GitHub Pages, bygd fra repoets data. [README](nettside/README.md) |
 | `docs/` | Guider og prosjektnotater, med historikk. [Innhold](docs/README.md) |
-| `test/` | Testdata: en dags `birds.json` til å rendre siden med lokalt. |
+| `test/` | Testene (pytest), og en dags `birds.json` til å rendre siden med lokalt. |
 
 `AGENTS.md` beskriver konvensjonene i repoet for den som skal jobbe i det, med
 eller uten en kodeagent.

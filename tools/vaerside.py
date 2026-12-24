@@ -85,7 +85,7 @@ def punkter(varsel: dict) -> list[dict]:
         d = p["data"]
         det = d["instant"]["details"]
 
-        def blokk(navn):
+        def blokk(navn, d=d):
             b = d.get(navn)
             if not b:
                 return None

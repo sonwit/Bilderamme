@@ -30,7 +30,7 @@ i `/opt/fugleramme/`, eid av brukeren tjenestene kjører som. Ingenting i
 
 ```bash
 python3 -m venv /opt/fugleramme/venv
-/opt/fugleramme/venv/bin/pip install google-genai pillow numpy requests playwright
+/opt/fugleramme/venv/bin/pip install google-genai pillow numpy requests playwright scipy
 /opt/fugleramme/venv/bin/playwright install chromium-headless-shell
 
 python3 -m venv /opt/fugleramme/venv-birdnet

@@ -236,7 +236,7 @@ def _start(subject, style=None, ref_images=None):
 def _start_send(name):
     return _launch(lambda: _prepare_from_archive(name),
                    f"sender arkivbilde: {name}",
-                   f"Sender bildet til rammen. Klart på skjermen om ~30 sekunder.")
+                   "Sender bildet til rammen. Klart på skjermen om ~30 sekunder.")
 
 
 # ----------------------------------------------------------------------
@@ -447,7 +447,7 @@ class Handler(BaseHTTPRequestHandler):
         if path == "/api/generate":
             try:
                 d = json.loads(raw) if raw else {}
-            except Exception:
+            except Exception:  # noqa: BLE001
                 return self._reply_json(400, {"ok": False, "message": "Ugyldig JSON."})
             emne = (d.get("emne") or "").strip()
             stil = (d.get("stil") or "").strip() or None
@@ -458,7 +458,7 @@ class Handler(BaseHTTPRequestHandler):
                     im = _decode_seed(s)
                     if im is not None:
                         refs.append(im)
-                except Exception as e:
+                except Exception as e:  # noqa: BLE001
                     return self._reply_json(400, {"ok": False, "message": f"Kunne ikke lese referansebilde: {e}"})
             if not emne and not refs:
                 return self._reply_json(400, {"ok": False, "message": "Skriv et emne eller last opp et bilde."})
@@ -468,7 +468,7 @@ class Handler(BaseHTTPRequestHandler):
         if path == "/api/send":
             try:
                 d = json.loads(raw) if raw else {}
-            except Exception:
+            except Exception:  # noqa: BLE001
                 return self._reply_json(400, {"ok": False, "message": "Ugyldig JSON."})
             name = os.path.basename((d.get("name") or "").strip())
             if not name.lower().endswith(".png") or not os.path.isfile(os.path.join(gen.ARCHIVE_DIR, name)):
@@ -504,7 +504,7 @@ def _parse_subject(raw, ctype):
                 for k in ("emne", "subject", "text"):
                     if d.get(k):
                         return str(d[k]).strip() or None
-        except Exception:
+        except Exception:  # noqa: BLE001
             pass
     if "form-urlencoded" in ctype or raw.startswith(("emne=", "subject=", "text=")):
         d = parse_qs(raw)

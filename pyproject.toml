@@ -1,0 +1,33 @@
+# Avhengigheter og verktoeyoppsett. Prosjektet er en samling script, ikke en
+# pakke, saa her er ingen [build-system]: installer gruppen du trenger med
+#     pip install --group test          (pip 25.1 eller nyere)
+[project]
+name = "fugleramme"
+version = "0"
+description = "E-ink-ramme som viser fuglene som ble hørt i hagen"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { file = "LICENSE" }
+dependencies = []
+
+# Én gruppe per venv paa serveren, se deploy/README.md. De holdes adskilt med
+# vilje: BirdNET drar inn TensorFlow, og bildekjeden skal ikke arve det.
+[dependency-groups]
+bilde = ["google-genai", "numpy", "pillow", "playwright", "requests", "scipy"]
+birdnet = ["birdnetlib", "numpy", "soundfile"]
+test = ["numpy", "pillow", "pytest", "ruff"]
+
+[tool.pytest.ini_options]
+testpaths = ["test"]
+pythonpath = ["tools"]
+
+[tool.ruff]
+target-version = "py312"
+
+[tool.ruff.lint]
+# Regler som finner feil, ikke stil: ubrukte navn (F), vanlige fallgruver (B)
+# og unntak som svelges uten at det er et valg (BLE).
+select = ["E4", "E7", "E9", "F", "B", "BLE"]
+# E702/E731/E741 er skrivemaate. B905 (zip uten strict) er riktig her: listene
+# lages parvis av samme kilde.
+ignore = ["E702", "E731", "E741", "B905"]

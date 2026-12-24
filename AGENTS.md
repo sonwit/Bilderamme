@@ -29,6 +29,7 @@ Anlegget er i drift; det du endrer, kjører i en hage neste morgen.
 ## Kommandoer
 
 ```bash
+pip install --group test && ruff check . && pytest                  # testene, uten nett
 python3 -m py_compile tools/*.py                                   # alt kompilerer?
 python3 tools/render_daily_panel.py --birds test/data/birds-2026-08-28.json \
         --no-weather --out /tmp/panel.html                         # siden uten nett
@@ -41,8 +42,11 @@ python3 tools/artsstatistikk.py data/observations.jsonl nettside/statistikk.json
 venv/bin/python3 repo/tools/eksporter_dag.py --ikke-push        # paa serveren: dagen til nettsiden, uten push
 ```
 
-Det finnes ingen testsuite. `test/data/` har en dags `birds.json`; rendringen
-av siden med den er den raskeste kontrollen på at kjeden ikke er brukket.
+Testene ligger i `test/` og dekker den rene logikken. De skal ikke trenge nett,
+brett eller modellkall. Retter du en feil, legg til en test som hadde fanget
+den. `test/data/` har en dags `birds.json`; rendringen av siden med den er den
+raskeste kontrollen på at kjeden ikke er brukket. Avhengighetene står i
+`pyproject.toml`, én gruppe per venv på serveren.
 Rendring til PNG (`render_panel_png.py`) krever Playwright og kjøres på
 serveren.
 

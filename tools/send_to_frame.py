@@ -14,7 +14,6 @@ Krever:  pip install pillow numpy   (bruker http.client fra standardbiblioteket 
 """
 
 import argparse
-import sys
 import numpy as np
 from PIL import Image, ImageOps
 

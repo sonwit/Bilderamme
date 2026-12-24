@@ -1,0 +1,33 @@
+# Ruff og pytest paa hver push og pull request. Rendrer ogsaa siden med
+# testdagen, som er den raskeste kontrollen paa at kjeden henger sammen.
+name: Sjekk
+
+on:
+  push:
+    branches: [main]
+    # eksporter_dag.py pusher dagens fugler flere ganger om dagen. Bare data
+    # trenger ingen testkjoering.
+    paths-ignore:
+      - "nettside/dager/**"
+      - "nettside/statistikk.json"
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  sjekk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --upgrade pip
+      - run: pip install --group test
+      - run: ruff check .
+      - run: pytest
+      - run: >
+          python tools/render_daily_panel.py
+          --birds test/data/birds-2026-08-28.json
+          --no-weather --out /tmp/panel.html

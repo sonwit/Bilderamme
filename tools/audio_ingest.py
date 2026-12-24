@@ -188,7 +188,7 @@ class Handler(BaseHTTPRequestHandler):
             try:
                 new_cfg = json.loads(raw)
                 assert isinstance(new_cfg, dict)
-            except Exception:
+            except Exception:  # noqa: BLE001
                 return self._reply(400, {"ok": False, "message": "Body maa vaere et JSON-objekt."})
             tmp = CONFIG_PATH + ".tmp"
             with open(tmp, "w") as f:

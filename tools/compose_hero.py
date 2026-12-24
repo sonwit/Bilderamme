@@ -282,7 +282,7 @@ def main() -> int:
         print(f"Mal: {os.path.basename(GREN_PNG)} (gren som foerste referanse)")
     print("Arter: " + ", ".join(
         norwegian_name(s["scientific_name"], s["common_name"]) for s in species))
-    print(f"Forelegg: " + ", ".join(os.path.basename(plate_path(s["scientific_name"]))
+    print("Forelegg: " + ", ".join(os.path.basename(plate_path(s["scientific_name"]))
                                     for s in species))
     print(f"Prompt: {prompt}")
     if args.dry_run:
@@ -328,7 +328,7 @@ def main() -> int:
     # som teksten faktisk havner i.
     soner = forhaands_soner if args.full else {}
     for navn, v in soner.items():
-        merk = "ren" if v["ren"] else f"OPPTATT — teksten faar hvit pute"
+        merk = "ren" if v["ren"] else "OPPTATT — teksten faar hvit pute"
         print(f"  sone {navn:9s} {v['blekk']*100:5.1f} % blekk, "
               f"verste baand {v['verst']*100:5.1f} %  {merk}")
 
