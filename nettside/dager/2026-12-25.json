@@ -1,10 +1,10 @@
 {
  "dato": "2026-12-25",
- "tegnet": "09:37",
- "periode": "07:43–09:29",
- "opptak": 4,
- "vaer": "Regn · 4° · 6 m/s",
- "antall_arter": 1,
+ "tegnet": "16:00",
+ "periode": "07:43–15:58",
+ "opptak": 14,
+ "vaer": "Tåke · 5° · 3 m/s",
+ "antall_arter": 3,
  "hoert": [
   {
    "nr": 1,
@@ -25,12 +25,25 @@
    ]
   }
  ],
- "ogsaa": [],
+ "ogsaa": [
+  "Toppmeis",
+  "Granmeis"
+ ],
  "bilde": "2026-12-25.png",
  "doegn": [
   {"t": "07:43", "arter": []},
   {"t": "07:59", "arter": []},
   {"t": "08:58", "arter": []},
-  {"t": "09:29", "arter": [["Kråke", "Corvus cornix", 58]]}
+  {"t": "09:29", "arter": [["Kråke", "Corvus cornix", 58]]},
+  {"t": "09:59", "arter": []},
+  {"t": "10:29", "arter": []},
+  {"t": "10:59", "arter": []},
+  {"t": "11:29", "arter": []},
+  {"t": "11:59", "arter": []},
+  {"t": "12:29", "arter": []},
+  {"t": "12:59", "arter": []},
+  {"t": "13:58", "arter": []},
+  {"t": "14:58", "arter": []},
+  {"t": "15:58", "arter": []}
  ]
 }
