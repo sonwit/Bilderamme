@@ -1,7 +1,7 @@
 {
  "fra": "2026-07-26",
- "til": "2026-12-24",
- "dager_med_opptak": 138,
+ "til": "2026-12-25",
+ "dager_med_opptak": 139,
  "terskel": 0.5,
  "arter": {
   "Pica pica": {
@@ -76,17 +76,17 @@
    "foerst": "2026-11-08",
    "sist": "2026-12-24"
   },
+  "Corvus cornix": {
+   "dager": 11,
+   "beste": 0.84,
+   "foerst": "2026-08-29",
+   "sist": "2026-12-25"
+  },
   "Dendrocopos major": {
    "dager": 11,
    "beste": 0.82,
    "foerst": "2026-08-07",
    "sist": "2026-12-21"
-  },
-  "Corvus cornix": {
-   "dager": 10,
-   "beste": 0.84,
-   "foerst": "2026-08-29",
-   "sist": "2026-12-24"
   },
   "Fringilla coelebs": {
    "dager": 9,
