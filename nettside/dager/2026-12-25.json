@@ -1,10 +1,10 @@
 {
  "dato": "2026-12-25",
- "tegnet": "16:00",
- "periode": "07:43–15:58",
- "opptak": 14,
- "vaer": "Tåke · 5° · 3 m/s",
- "antall_arter": 3,
+ "tegnet": "07:07",
+ "periode": "07:43–20:58",
+ "opptak": 19,
+ "vaer": "Tåke · 4° · 3 m/s",
+ "antall_arter": 4,
  "hoert": [
   {
    "nr": 1,
@@ -27,7 +27,8 @@
  ],
  "ogsaa": [
   "Toppmeis",
-  "Granmeis"
+  "Granmeis",
+  "Sangsvane"
  ],
  "bilde": "2026-12-25.png",
  "doegn": [
@@ -44,6 +45,11 @@
   {"t": "12:59", "arter": []},
   {"t": "13:58", "arter": []},
   {"t": "14:58", "arter": []},
-  {"t": "15:58", "arter": []}
+  {"t": "15:58", "arter": []},
+  {"t": "16:58", "arter": []},
+  {"t": "17:58", "arter": []},
+  {"t": "18:58", "arter": []},
+  {"t": "19:58", "arter": []},
+  {"t": "20:58", "arter": []}
  ]
 }
