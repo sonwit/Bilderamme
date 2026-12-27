@@ -1,39 +1,89 @@
 {
  "dato": "2026-12-27",
- "tegnet": "09:37",
- "periode": "07:40–09:29",
- "opptak": 4,
- "vaer": "Overskyet · 3° · 3 m/s",
- "antall_arter": 3,
+ "tegnet": "16:00",
+ "periode": "07:40–15:58",
+ "opptak": 14,
+ "vaer": "Delvis skyet · 1° · 3 m/s",
+ "antall_arter": 9,
  "hoert": [
   {
    "nr": 1,
    "norsk": "Grønnfink",
    "latin": "Chloris chloris",
-   "sikkerhet": 79,
-   "tid": "09:29",
-   "belegg": "2 ggr",
+   "sikkerhet": 88,
+   "tid": "09:29–11:59",
+   "belegg": "2 økter",
    "boks": [
-    582,
-    1232,
-    776,
-    1377
+    238,
+    1242,
+    422,
+    1380
    ],
    "merke": [
-    664,
-    1382
+    314,
+    1386
+   ]
+  },
+  {
+   "nr": 2,
+   "norsk": "Skjære",
+   "latin": "Pica pica",
+   "sikkerhet": 77,
+   "tid": "09:59",
+   "belegg": "1 ggr",
+   "boks": [
+    592,
+    1144,
+    964,
+    1418
+   ],
+   "merke": [
+    675,
+    1386
+   ]
+  },
+  {
+   "nr": 3,
+   "norsk": "Gråsisik",
+   "latin": "Acanthis flammea",
+   "sikkerhet": 39,
+   "tid": "11:59–12:29",
+   "belegg": "2 økter",
+   "boks": [
+    809,
+    914,
+    944,
+    1049
+   ],
+   "merke": [
+    864,
+    1052
    ]
   }
  ],
  "ogsaa": [
   "Svartkråke",
-  "Stjertmeis"
+  "Blåmeis",
+  "Stjertmeis",
+  "Kjøttmeis",
+  "Rødvingetrost",
+  "Dompap"
  ],
  "bilde": "2026-12-27.png",
  "doegn": [
   {"t": "07:40", "arter": []},
   {"t": "07:59", "arter": []},
   {"t": "08:58", "arter": []},
-  {"t": "09:29", "arter": [["Grønnfink", "Chloris chloris", 79]]}
+  {"t": "09:29", "arter": [["Grønnfink", "Chloris chloris", 79]]},
+  {"t": "09:59", "arter": [["Skjære", "Pica pica", 77]]},
+  {"t": "10:29", "arter": []},
+  {"t": "10:59", "arter": []},
+  {"t": "11:29", "arter": []},
+  {"t": "11:59", "arter": [["Grønnfink", "Chloris chloris", 88]]},
+  {"t": "12:29", "arter": []},
+  {"t": "12:59", "arter": []},
+  {"t": "13:58", "arter": []},
+  {"t": "14:58", "arter": []},
+  {"t": "15:58", "arter": []}
  ]
 }
