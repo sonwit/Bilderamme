@@ -1,0 +1,39 @@
+{
+ "dato": "2026-12-27",
+ "tegnet": "09:37",
+ "periode": "07:40–09:29",
+ "opptak": 4,
+ "vaer": "Overskyet · 3° · 3 m/s",
+ "antall_arter": 3,
+ "hoert": [
+  {
+   "nr": 1,
+   "norsk": "Grønnfink",
+   "latin": "Chloris chloris",
+   "sikkerhet": 79,
+   "tid": "09:29",
+   "belegg": "2 ggr",
+   "boks": [
+    582,
+    1232,
+    776,
+    1377
+   ],
+   "merke": [
+    664,
+    1382
+   ]
+  }
+ ],
+ "ogsaa": [
+  "Svartkråke",
+  "Stjertmeis"
+ ],
+ "bilde": "2026-12-27.png",
+ "doegn": [
+  {"t": "07:40", "arter": []},
+  {"t": "07:59", "arter": []},
+  {"t": "08:58", "arter": []},
+  {"t": "09:29", "arter": [["Grønnfink", "Chloris chloris", 79]]}
+ ]
+}
