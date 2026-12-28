@@ -1,14 +1,14 @@
 {
  "fra": "2026-07-26",
- "til": "2026-12-27",
- "dager_med_opptak": 141,
+ "til": "2026-12-28",
+ "dager_med_opptak": 142,
  "terskel": 0.5,
  "arter": {
   "Pica pica": {
-   "dager": 78,
+   "dager": 79,
    "beste": 1.0,
    "foerst": "2026-07-27",
-   "sist": "2026-12-27"
+   "sist": "2026-12-28"
   },
   "Chloris chloris": {
    "dager": 51,
@@ -35,10 +35,10 @@
    "sist": "2026-12-14"
   },
   "Pyrrhula pyrrhula": {
-   "dager": 30,
+   "dager": 31,
    "beste": 0.99,
    "foerst": "2026-09-08",
-   "sist": "2026-12-21"
+   "sist": "2026-12-28"
   },
   "Passer montanus": {
    "dager": 29,
