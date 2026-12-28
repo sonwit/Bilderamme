@@ -1,18 +1,18 @@
 {
  "dato": "2026-12-28",
- "tegnet": "09:37",
- "periode": "07:40–09:29",
- "opptak": 4,
- "vaer": "Tåke · 1° · 2 m/s",
- "antall_arter": 2,
+ "tegnet": "16:00",
+ "periode": "07:40–15:58",
+ "opptak": 14,
+ "vaer": "Lettskyet · 1° · 4 m/s",
+ "antall_arter": 6,
  "hoert": [
   {
    "nr": 1,
    "norsk": "Skjære",
    "latin": "Pica pica",
    "sikkerhet": 85,
-   "tid": "09:29",
-   "belegg": "3 ggr",
+   "tid": "09:29–09:59",
+   "belegg": "2 økter",
    "boks": [
     592,
     1144,
@@ -26,29 +26,61 @@
   },
   {
    "nr": 2,
-   "norsk": "Dompap",
-   "latin": "Pyrrhula pyrrhula",
-   "sikkerhet": 62,
-   "tid": "08:58",
+   "norsk": "Kjernebiter",
+   "latin": "Coccothraustes coccothraustes",
+   "sikkerhet": 74,
+   "tid": "11:29",
    "belegg": "1 ggr",
    "boks": [
-    247,
-    1223,
-    404,
-    1398
+    273,
+    1215,
+    466,
+    1379
    ],
    "merke": [
     314,
     1386
    ]
+  },
+  {
+   "nr": 3,
+   "norsk": "Dompap",
+   "latin": "Pyrrhula pyrrhula",
+   "sikkerhet": 62,
+   "tid": "08:58–10:59",
+   "belegg": "2 økter",
+   "boks": [
+    851,
+    900,
+    996,
+    1062
+   ],
+   "merke": [
+    864,
+    1052
+   ]
   }
  ],
- "ogsaa": [],
+ "ogsaa": [
+  "Kjøttmeis",
+  "Skogdue",
+  "Skogsnipe"
+ ],
  "bilde": "2026-12-28.png",
  "doegn": [
   {"t": "07:40", "arter": []},
   {"t": "07:59", "arter": []},
   {"t": "08:58", "arter": [["Dompap", "Pyrrhula pyrrhula", 62]]},
-  {"t": "09:29", "arter": [["Skjære", "Pica pica", 85]]}
+  {"t": "09:29", "arter": [["Skjære", "Pica pica", 85]]},
+  {"t": "09:59", "arter": [["Skjære", "Pica pica", 62]]},
+  {"t": "10:29", "arter": []},
+  {"t": "10:59", "arter": []},
+  {"t": "11:29", "arter": [["Kjernebiter", "Coccothraustes coccothraustes", 74]]},
+  {"t": "11:59", "arter": []},
+  {"t": "12:29", "arter": []},
+  {"t": "12:59", "arter": []},
+  {"t": "13:58", "arter": []},
+  {"t": "14:58", "arter": []},
+  {"t": "15:58", "arter": []}
  ]
 }
