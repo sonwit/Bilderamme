@@ -1,32 +1,53 @@
 {
  "dato": "2026-12-29",
- "tegnet": "09:37",
- "periode": "07:40–09:29",
- "opptak": 4,
- "vaer": "Delvis skyet · 0° · 3 m/s",
- "antall_arter": 3,
+ "tegnet": "16:00",
+ "periode": "07:40–15:58",
+ "opptak": 14,
+ "vaer": "Delvis skyet · 0° · 2 m/s",
+ "antall_arter": 7,
  "hoert": [
   {
    "nr": 1,
+   "norsk": "Skjære",
+   "latin": "Pica pica",
+   "sikkerhet": 99,
+   "tid": "10:59–13:58",
+   "belegg": "3 økter",
+   "boks": [
+    592,
+    1144,
+    964,
+    1418
+   ],
+   "merke": [
+    675,
+    1386
+   ]
+  },
+  {
+   "nr": 2,
    "norsk": "Flaggspett",
    "latin": "Dendrocopos major",
    "sikkerhet": 75,
-   "tid": "08:58",
-   "belegg": "9 ggr",
+   "tid": "08:58–12:29",
+   "belegg": "2 økter",
    "boks": [
-    679,
-    1228,
-    789,
-    1483
+    330,
+    1238,
+    435,
+    1481
    ],
    "merke": [
-    664,
-    1382
+    314,
+    1386
    ]
   }
  ],
  "ogsaa": [
+  "Svartkråke",
   "Hubro",
+  "Gråsisik",
+  "Kråke",
   "Bydue"
  ],
  "bilde": "2026-12-29.png",
@@ -34,6 +55,16 @@
   {"t": "07:40", "arter": []},
   {"t": "07:59", "arter": []},
   {"t": "08:58", "arter": [["Flaggspett", "Dendrocopos major", 75]]},
-  {"t": "09:29", "arter": []}
+  {"t": "09:29", "arter": []},
+  {"t": "09:59", "arter": []},
+  {"t": "10:29", "arter": []},
+  {"t": "10:59", "arter": [["Skjære", "Pica pica", 99]]},
+  {"t": "11:29", "arter": []},
+  {"t": "11:59", "arter": [["Skjære", "Pica pica", 94]]},
+  {"t": "12:29", "arter": []},
+  {"t": "12:59", "arter": []},
+  {"t": "13:58", "arter": []},
+  {"t": "14:58", "arter": []},
+  {"t": "15:58", "arter": []}
  ]
 }
