@@ -1,0 +1,55 @@
+{
+ "dato": "2026-12-30",
+ "tegnet": "16:00",
+ "periode": "07:42–15:58",
+ "opptak": 21,
+ "vaer": "Overskyet · -5° · 1 m/s",
+ "antall_arter": 2,
+ "hoert": [
+  {
+   "nr": 1,
+   "norsk": "Gråhegre",
+   "latin": "Ardea cinerea",
+   "sikkerhet": 82,
+   "tid": "12:39",
+   "belegg": "1 ggr",
+   "boks": [
+    592,
+    570,
+    1069,
+    719
+   ],
+   "merke": [
+    1105,
+    719
+   ]
+  }
+ ],
+ "ogsaa": [
+  "Stokkand"
+ ],
+ "bilde": "2026-12-30.png",
+ "doegn": [
+  {"t": "07:42", "arter": []},
+  {"t": "07:59", "arter": []},
+  {"t": "08:58", "arter": []},
+  {"t": "09:29", "arter": []},
+  {"t": "09:59", "arter": []},
+  {"t": "10:29", "arter": []},
+  {"t": "10:59", "arter": []},
+  {"t": "11:14", "arter": []},
+  {"t": "11:19", "arter": []},
+  {"t": "11:29", "arter": []},
+  {"t": "11:39", "arter": []},
+  {"t": "11:49", "arter": []},
+  {"t": "11:59", "arter": []},
+  {"t": "12:09", "arter": []},
+  {"t": "12:19", "arter": []},
+  {"t": "12:39", "arter": [["Gråhegre", "Ardea cinerea", 82]]},
+  {"t": "12:59", "arter": []},
+  {"t": "13:19", "arter": []},
+  {"t": "13:59", "arter": []},
+  {"t": "14:58", "arter": []},
+  {"t": "15:58", "arter": []}
+ ]
+}
